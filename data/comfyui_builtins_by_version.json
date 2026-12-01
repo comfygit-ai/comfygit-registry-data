@@ -1,6 +1,6 @@
 {
-  "version": "2026.11.28",
-  "generated_at": "2026-11-28T09:39:21.503813+00:00",
+  "version": "2026.12.01",
+  "generated_at": "2026-12-01T18:23:09.724857+00:00",
   "comfyui_versions_processed": [
     "v0.3.0",
     "v0.3.1",
@@ -212,13 +212,14 @@
     "v0.46.1",
     "v0.46.2",
     "v0.46.3",
-    "v0.46.4"
+    "v0.46.4",
+    "v0.47.0"
   ],
   "stats": {
-    "total_builtins": 1155,
-    "versions_processed": 211,
-    "newest_version": "v0.46.4",
-    "nodes_added_in_latest": 4
+    "total_builtins": 1162,
+    "versions_processed": 212,
+    "newest_version": "v0.47.0",
+    "nodes_added_in_latest": 7
   },
   "builtins": {
     "APG": {
@@ -542,6 +543,22 @@
     },
     "ByteDanceSeedAudio": {
       "introduced_in": "v0.27.1",
+      "category": "api"
+    },
+    "ByteDanceSeedAudio15": {
+      "introduced_in": "v0.47.0",
+      "category": "api"
+    },
+    "ByteDanceSeedAudio15StemSeparation": {
+      "introduced_in": "v0.47.0",
+      "category": "api"
+    },
+    "ByteDanceSeedAudio15VideoToAudio": {
+      "introduced_in": "v0.47.0",
+      "category": "api"
+    },
+    "ByteDanceSeedAudio15VideoTranslation": {
+      "introduced_in": "v0.47.0",
       "category": "api"
     },
     "ByteDanceSeedNode": {
@@ -2815,6 +2832,10 @@
       "introduced_in": "v0.43.0",
       "category": "extras"
     },
+    "ModelMergeMiniMaxH3": {
+      "introduced_in": "v0.47.0",
+      "category": "extras"
+    },
     "ModelMergeMochiPreview": {
       "introduced_in": "v0.3.0",
       "category": "extras"
@@ -4132,6 +4153,14 @@
     },
     "Tencent3DTextureEditNode": {
       "introduced_in": "v0.14.0",
+      "category": "api"
+    },
+    "TencentHunyuan3D36ImageToModelNode": {
+      "introduced_in": "v0.47.0",
+      "category": "api"
+    },
+    "TencentHunyuan3D36TextToModelNode": {
+      "introduced_in": "v0.47.0",
       "category": "api"
     },
     "TencentHyNode": {
