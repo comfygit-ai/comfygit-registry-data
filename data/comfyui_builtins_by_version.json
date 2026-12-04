@@ -1,6 +1,6 @@
 {
-  "version": "2026.12.02",
-  "generated_at": "2026-12-02T23:38:00.158814+00:00",
+  "version": "2026.12.04",
+  "generated_at": "2026-12-04T02:44:10.337510+00:00",
   "comfyui_versions_processed": [
     "v0.3.0",
     "v0.3.1",
@@ -214,13 +214,14 @@
     "v0.46.3",
     "v0.46.4",
     "v0.47.0",
-    "v0.47.1"
+    "v0.47.1",
+    "v0.47.2"
   ],
   "stats": {
-    "total_builtins": 1167,
-    "versions_processed": 213,
-    "newest_version": "v0.47.1",
-    "nodes_added_in_latest": 5
+    "total_builtins": 1169,
+    "versions_processed": 214,
+    "newest_version": "v0.47.2",
+    "nodes_added_in_latest": 2
   },
   "builtins": {
     "APG": {
@@ -1245,6 +1246,10 @@
     "Flux2Scheduler": {
       "introduced_in": "v0.3.72",
       "category": "extras"
+    },
+    "Flux31ImageNode": {
+      "introduced_in": "v0.47.2",
+      "category": "api"
     },
     "Flux3ImageNode": {
       "introduced_in": "v0.38.2",
@@ -2399,6 +2404,10 @@
     },
     "LtxApiVideoAlphaGen": {
       "introduced_in": "v0.45.1",
+      "category": "api"
+    },
+    "LtxApiVideoCompositing": {
+      "introduced_in": "v0.47.2",
       "category": "api"
     },
     "LtxApiVideoReframe": {
@@ -3600,11 +3609,13 @@
     },
     "RunwayFirstLastFrameNode": {
       "introduced_in": "v0.3.37",
-      "category": "api"
+      "category": "api",
+      "removed_in": "v0.47.2"
     },
     "RunwayImageToVideoNodeGen3a": {
       "introduced_in": "v0.3.37",
-      "category": "api"
+      "category": "api",
+      "removed_in": "v0.47.2"
     },
     "RunwayImageToVideoNodeGen4": {
       "introduced_in": "v0.3.37",
