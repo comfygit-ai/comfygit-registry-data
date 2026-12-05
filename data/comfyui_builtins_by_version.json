@@ -1,6 +1,6 @@
 {
-  "version": "2026.12.04",
-  "generated_at": "2026-12-04T02:44:10.337510+00:00",
+  "version": "2026.12.05",
+  "generated_at": "2026-12-05T10:00:07.083538+00:00",
   "comfyui_versions_processed": [
     "v0.3.0",
     "v0.3.1",
@@ -215,13 +215,14 @@
     "v0.46.4",
     "v0.47.0",
     "v0.47.1",
-    "v0.47.2"
+    "v0.47.2",
+    "v0.47.3"
   ],
   "stats": {
-    "total_builtins": 1169,
-    "versions_processed": 214,
-    "newest_version": "v0.47.2",
-    "nodes_added_in_latest": 2
+    "total_builtins": 1172,
+    "versions_processed": 215,
+    "newest_version": "v0.47.3",
+    "nodes_added_in_latest": 3
   },
   "builtins": {
     "APG": {
@@ -1439,6 +1440,14 @@
       "introduced_in": "v0.35.2",
       "category": "api"
     },
+    "GeminiTextToDialog": {
+      "introduced_in": "v0.47.3",
+      "category": "api"
+    },
+    "GeminiTextToSpeech": {
+      "introduced_in": "v0.47.3",
+      "category": "api"
+    },
     "GeminiVideoOmni": {
       "introduced_in": "v0.27.0",
       "category": "api"
@@ -2416,6 +2425,10 @@
     },
     "LtxApiVideoSdrToHdr": {
       "introduced_in": "v0.45.1",
+      "category": "api"
+    },
+    "LtxApiVideoShotEdit": {
+      "introduced_in": "v0.47.3",
       "category": "api"
     },
     "LtxApiVideoUpscale": {
