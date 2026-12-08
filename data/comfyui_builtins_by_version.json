@@ -1,6 +1,6 @@
 {
-  "version": "2026.12.05",
-  "generated_at": "2026-12-05T10:00:07.083538+00:00",
+  "version": "2026.12.08",
+  "generated_at": "2026-12-08T12:39:37.730682+00:00",
   "comfyui_versions_processed": [
     "v0.3.0",
     "v0.3.1",
@@ -216,13 +216,14 @@
     "v0.47.0",
     "v0.47.1",
     "v0.47.2",
-    "v0.47.3"
+    "v0.47.3",
+    "v0.47.4"
   ],
   "stats": {
-    "total_builtins": 1172,
-    "versions_processed": 215,
-    "newest_version": "v0.47.3",
-    "nodes_added_in_latest": 3
+    "total_builtins": 1177,
+    "versions_processed": 216,
+    "newest_version": "v0.47.4",
+    "nodes_added_in_latest": 5
   },
   "builtins": {
     "APG": {
@@ -1542,6 +1543,22 @@
     },
     "HappyHorseVideoEditApi": {
       "introduced_in": "v0.20.0",
+      "category": "api"
+    },
+    "HappyWanImageToVideoApi": {
+      "introduced_in": "v0.47.4",
+      "category": "api"
+    },
+    "HappyWanReferenceToVideoApi": {
+      "introduced_in": "v0.47.4",
+      "category": "api"
+    },
+    "HappyWanVideoEditApi": {
+      "introduced_in": "v0.47.4",
+      "category": "api"
+    },
+    "HappyWanVideoExtendApi": {
+      "introduced_in": "v0.47.4",
       "category": "api"
     },
     "HeyGenAvatar6IdentityToVideoNode": {
@@ -4756,6 +4773,10 @@
     },
     "ViduTextToVideoNode": {
       "introduced_in": "v0.3.51",
+      "category": "api"
+    },
+    "ViggleRemakeNode": {
+      "introduced_in": "v0.47.4",
       "category": "api"
     },
     "ViggleVideoRemixNode": {
