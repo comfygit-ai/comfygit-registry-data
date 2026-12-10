@@ -1,6 +1,6 @@
 {
-  "version": "2026.12.09",
-  "generated_at": "2026-12-09T13:59:51.671417+00:00",
+  "version": "2026.12.10",
+  "generated_at": "2026-12-10T16:12:22.894821+00:00",
   "comfyui_versions_processed": [
     "v0.3.0",
     "v0.3.1",
@@ -218,13 +218,15 @@
     "v0.47.2",
     "v0.47.3",
     "v0.47.4",
-    "v0.47.5"
+    "v0.47.5",
+    "v0.48.0",
+    "v0.48.1"
   ],
   "stats": {
-    "total_builtins": 1179,
-    "versions_processed": 217,
-    "newest_version": "v0.47.5",
-    "nodes_added_in_latest": 2
+    "total_builtins": 1187,
+    "versions_processed": 219,
+    "newest_version": "v0.48.1",
+    "nodes_added_in_latest": 0
   },
   "builtins": {
     "APG": {
@@ -572,6 +574,10 @@
     },
     "ByteDanceSeedNode": {
       "introduced_in": "v0.22.0",
+      "category": "api"
+    },
+    "ByteDanceSeedTTS3": {
+      "introduced_in": "v0.48.0",
       "category": "api"
     },
     "ByteDanceSeedreamLayerSeparationNode": {
@@ -1041,6 +1047,18 @@
     "DiffusersLoader": {
       "introduced_in": "v0.3.0",
       "category": "core"
+    },
+    "Direct3DV3Conditioning": {
+      "introduced_in": "v0.48.0",
+      "category": "extras"
+    },
+    "Direct3DV3Decode": {
+      "introduced_in": "v0.48.0",
+      "category": "extras"
+    },
+    "Direct3DV3UpsampleStage": {
+      "introduced_in": "v0.48.0",
+      "category": "extras"
     },
     "DisableNoise": {
       "introduced_in": "v0.3.0",
@@ -1692,6 +1710,14 @@
     },
     "HypernetworkLoader": {
       "introduced_in": "v0.3.0",
+      "category": "extras"
+    },
+    "Ideogram46MagicPrompt": {
+      "introduced_in": "v0.48.0",
+      "category": "extras"
+    },
+    "Ideogram46Snapback": {
+      "introduced_in": "v0.48.0",
       "category": "extras"
     },
     "Ideogram4Scheduler": {
@@ -3071,6 +3097,10 @@
       "category": "api",
       "removed_in": "v0.38.0"
     },
+    "OpenModelState": {
+      "introduced_in": "v0.48.0",
+      "category": "extras"
+    },
     "OpenRouterImageNode": {
       "introduced_in": "v0.35.1",
       "category": "api"
@@ -3884,6 +3914,10 @@
       "introduced_in": "v0.3.41",
       "category": "extras",
       "removed_in": "v0.3.76"
+    },
+    "SaveModelState": {
+      "introduced_in": "v0.48.0",
+      "category": "extras"
     },
     "SavePointCloud": {
       "introduced_in": "v0.28.0",
