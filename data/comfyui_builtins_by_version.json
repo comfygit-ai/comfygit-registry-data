@@ -1,6 +1,6 @@
 {
-  "version": "2026.12.10",
-  "generated_at": "2026-12-10T16:12:22.894821+00:00",
+  "version": "2026.12.11",
+  "generated_at": "2026-12-11T17:25:53.340855+00:00",
   "comfyui_versions_processed": [
     "v0.3.0",
     "v0.3.1",
@@ -220,13 +220,14 @@
     "v0.47.4",
     "v0.47.5",
     "v0.48.0",
-    "v0.48.1"
+    "v0.48.1",
+    "v0.48.2"
   ],
   "stats": {
-    "total_builtins": 1187,
-    "versions_processed": 219,
-    "newest_version": "v0.48.1",
-    "nodes_added_in_latest": 0
+    "total_builtins": 1192,
+    "versions_processed": 220,
+    "newest_version": "v0.48.2",
+    "nodes_added_in_latest": 5
   },
   "builtins": {
     "APG": {
@@ -1270,6 +1271,18 @@
     },
     "Flux31ImageNode": {
       "introduced_in": "v0.47.2",
+      "category": "api"
+    },
+    "Flux31ImageToVideoNode": {
+      "introduced_in": "v0.48.2",
+      "category": "api"
+    },
+    "Flux31ReferenceToVideoNode": {
+      "introduced_in": "v0.48.2",
+      "category": "api"
+    },
+    "Flux31TextToVideoNode": {
+      "introduced_in": "v0.48.2",
       "category": "api"
     },
     "Flux3ImageNode": {
@@ -2679,6 +2692,10 @@
       "introduced_in": "v0.9.2",
       "category": "api"
     },
+    "MeshyEditModelNode": {
+      "introduced_in": "v0.48.2",
+      "category": "api"
+    },
     "MeshyImageToModelNode": {
       "introduced_in": "v0.9.2",
       "category": "api"
@@ -2701,6 +2718,10 @@
     },
     "MeshyRigModelNode": {
       "introduced_in": "v0.9.2",
+      "category": "api"
+    },
+    "MeshyRiggingCheckNode": {
+      "introduced_in": "v0.48.2",
       "category": "api"
     },
     "MeshyTextToModelNode": {
