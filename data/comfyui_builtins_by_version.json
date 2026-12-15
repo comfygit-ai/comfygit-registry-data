@@ -1,6 +1,6 @@
 {
-  "version": "2026.12.11",
-  "generated_at": "2026-12-11T17:25:53.340855+00:00",
+  "version": "2026.12.15",
+  "generated_at": "2026-12-15T21:01:02.976937+00:00",
   "comfyui_versions_processed": [
     "v0.3.0",
     "v0.3.1",
@@ -221,13 +221,15 @@
     "v0.47.5",
     "v0.48.0",
     "v0.48.1",
-    "v0.48.2"
+    "v0.48.2",
+    "v0.49.0",
+    "v0.49.1"
   ],
   "stats": {
-    "total_builtins": 1192,
-    "versions_processed": 220,
-    "newest_version": "v0.48.2",
-    "nodes_added_in_latest": 5
+    "total_builtins": 1208,
+    "versions_processed": 222,
+    "newest_version": "v0.49.1",
+    "nodes_added_in_latest": 3
   },
   "builtins": {
     "APG": {
@@ -236,6 +238,10 @@
     },
     "ARVideoI2V": {
       "introduced_in": "v0.21.0",
+      "category": "extras"
+    },
+    "AceMusicFlashGenerateABC": {
+      "introduced_in": "v0.49.0",
       "category": "extras"
     },
     "AddLayer": {
@@ -725,6 +731,14 @@
       "introduced_in": "v0.3.76",
       "category": "extras"
     },
+    "Chat": {
+      "introduced_in": "v0.49.0",
+      "category": "extras"
+    },
+    "ChatInput": {
+      "introduced_in": "v0.49.0",
+      "category": "extras"
+    },
     "CheckpointLoader": {
       "introduced_in": "v0.3.0",
       "category": "core"
@@ -1119,6 +1133,10 @@
     },
     "EmptyARVideoLatent": {
       "introduced_in": "v0.21.0",
+      "category": "extras"
+    },
+    "EmptyAceMusicFlashLatentAudio": {
+      "introduced_in": "v0.49.0",
       "category": "extras"
     },
     "EmptyAceStep1.5LatentAudio": {
@@ -1855,6 +1873,10 @@
       "introduced_in": "v0.15.0",
       "category": "extras"
     },
+    "ImageOffset": {
+      "introduced_in": "v0.49.0",
+      "category": "extras"
+    },
     "ImageOnlyCheckpointLoader": {
       "introduced_in": "v0.3.0",
       "category": "extras"
@@ -1966,6 +1988,18 @@
     "KarrasScheduler": {
       "introduced_in": "v0.3.0",
       "category": "extras"
+    },
+    "Kling45DraftToFinalNode": {
+      "introduced_in": "v0.49.0",
+      "category": "api"
+    },
+    "Kling45ImageToVideoNode": {
+      "introduced_in": "v0.49.0",
+      "category": "api"
+    },
+    "Kling45TextToVideoNode": {
+      "introduced_in": "v0.49.0",
+      "category": "api"
     },
     "Kling4EditVideoNode": {
       "introduced_in": "v0.43.0",
@@ -2744,6 +2778,10 @@
       "introduced_in": "v0.9.2",
       "category": "api"
     },
+    "MeshyVideoToMotionNode": {
+      "introduced_in": "v0.49.0",
+      "category": "api"
+    },
     "MetaMuseImageEditApi": {
       "introduced_in": "v0.34.4",
       "category": "api"
@@ -3309,6 +3347,18 @@
       "introduced_in": "v0.34.0",
       "category": "api"
     },
+    "PixverseV7ImageToVideoNode": {
+      "introduced_in": "v0.49.1",
+      "category": "api"
+    },
+    "PixverseV7ReferenceToVideoNode": {
+      "introduced_in": "v0.49.1",
+      "category": "api"
+    },
+    "PixverseV7TextToVideoNode": {
+      "introduced_in": "v0.49.1",
+      "category": "api"
+    },
     "PolyexponentialScheduler": {
       "introduced_in": "v0.3.0",
       "category": "extras"
@@ -3791,6 +3841,10 @@
       "introduced_in": "v0.3.0",
       "category": "extras"
     },
+    "SampleAceMusicFlash": {
+      "introduced_in": "v0.49.0",
+      "category": "extras"
+    },
     "SamplerARVideo": {
       "introduced_in": "v0.21.0",
       "category": "extras"
@@ -3971,6 +4025,14 @@
     },
     "ScaleROPE": {
       "introduced_in": "v0.3.68",
+      "category": "extras"
+    },
+    "SeamlessTiling": {
+      "introduced_in": "v0.49.0",
+      "category": "extras"
+    },
+    "SeamlessTilingVAE": {
+      "introduced_in": "v0.49.0",
       "category": "extras"
     },
     "SeedNode": {
@@ -4296,6 +4358,10 @@
     "TencentTextToModelNode": {
       "introduced_in": "v0.11.0",
       "category": "api"
+    },
+    "TextEncodeAceMusicFlash": {
+      "introduced_in": "v0.49.0",
+      "category": "extras"
     },
     "TextEncodeAceStepAudio": {
       "introduced_in": "v0.3.33",
