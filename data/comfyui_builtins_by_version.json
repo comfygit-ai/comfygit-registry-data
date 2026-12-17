@@ -1,6 +1,6 @@
 {
-  "version": "2026.12.15",
-  "generated_at": "2026-12-15T21:01:02.976937+00:00",
+  "version": "2026.12.17",
+  "generated_at": "2026-12-17T07:56:59.568743+00:00",
   "comfyui_versions_processed": [
     "v0.3.0",
     "v0.3.1",
@@ -223,13 +223,14 @@
     "v0.48.1",
     "v0.48.2",
     "v0.49.0",
-    "v0.49.1"
+    "v0.49.1",
+    "v0.49.2"
   ],
   "stats": {
-    "total_builtins": 1208,
-    "versions_processed": 222,
-    "newest_version": "v0.49.1",
-    "nodes_added_in_latest": 3
+    "total_builtins": 1221,
+    "versions_processed": 223,
+    "newest_version": "v0.49.2",
+    "nodes_added_in_latest": 13
   },
   "builtins": {
     "APG": {
@@ -557,6 +558,14 @@
     },
     "ByteDanceImageToVideoNode": {
       "introduced_in": "v0.3.58",
+      "category": "api"
+    },
+    "ByteDanceSeed3DImageToMesh": {
+      "introduced_in": "v0.49.2",
+      "category": "api"
+    },
+    "ByteDanceSeed3DImageToModel": {
+      "introduced_in": "v0.49.2",
       "category": "api"
     },
     "ByteDanceSeedAudio": {
@@ -1487,6 +1496,10 @@
       "introduced_in": "v0.47.5",
       "category": "api"
     },
+    "GeminiNanoBanana3Upscale": {
+      "introduced_in": "v0.49.2",
+      "category": "api"
+    },
     "GeminiNode": {
       "introduced_in": "v0.3.37",
       "category": "api"
@@ -1677,6 +1690,34 @@
     },
     "HeyGenVoiceTextToSpeechNode": {
       "introduced_in": "v0.42.3",
+      "category": "api"
+    },
+    "Hi3DImageToModelNode": {
+      "introduced_in": "v0.49.2",
+      "category": "api"
+    },
+    "Hi3DImageToReliefNode": {
+      "introduced_in": "v0.49.2",
+      "category": "api"
+    },
+    "Hi3DMultiViewToModelNode": {
+      "introduced_in": "v0.49.2",
+      "category": "api"
+    },
+    "Hi3DMulticolorModelNode": {
+      "introduced_in": "v0.49.2",
+      "category": "api"
+    },
+    "Hi3DSplitModelNode": {
+      "introduced_in": "v0.49.2",
+      "category": "api"
+    },
+    "Hi3DTextureModelMultiViewNode": {
+      "introduced_in": "v0.49.2",
+      "category": "api"
+    },
+    "Hi3DTextureModelNode": {
+      "introduced_in": "v0.49.2",
       "category": "api"
     },
     "HiDreamO1PatchSeamSmoothing": {
@@ -2516,6 +2557,10 @@
     },
     "LtxApiVideoCompositing": {
       "introduced_in": "v0.47.2",
+      "category": "api"
+    },
+    "LtxApiVideoLayoutToRender": {
+      "introduced_in": "v0.49.2",
       "category": "api"
     },
     "LtxApiVideoReframe": {
@@ -3506,6 +3551,10 @@
     "RebatchLatents": {
       "introduced_in": "v0.3.0",
       "category": "extras"
+    },
+    "RecastProNode": {
+      "introduced_in": "v0.49.2",
+      "category": "api"
     },
     "RecordAudio": {
       "introduced_in": "v0.3.51",
@@ -4778,6 +4827,10 @@
     },
     "VeedDubbingNode": {
       "introduced_in": "v0.43.1",
+      "category": "api"
+    },
+    "VeedFabric2Node": {
+      "introduced_in": "v0.49.2",
       "category": "api"
     },
     "VeedFabricH3Node": {
