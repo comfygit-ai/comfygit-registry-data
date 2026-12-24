@@ -1,6 +1,6 @@
 {
-  "version": "2026.12.19",
-  "generated_at": "2026-12-19T07:16:45.493967+00:00",
+  "version": "2026.12.24",
+  "generated_at": "2026-12-24T08:05:40.114037+00:00",
   "comfyui_versions_processed": [
     "v0.3.0",
     "v0.3.1",
@@ -225,13 +225,14 @@
     "v0.49.0",
     "v0.49.1",
     "v0.49.2",
-    "v0.49.3"
+    "v0.49.3",
+    "v0.50.0"
   ],
   "stats": {
-    "total_builtins": 1224,
-    "versions_processed": 224,
-    "newest_version": "v0.49.3",
-    "nodes_added_in_latest": 3
+    "total_builtins": 1232,
+    "versions_processed": 225,
+    "newest_version": "v0.50.0",
+    "nodes_added_in_latest": 8
   },
   "builtins": {
     "APG": {
@@ -861,6 +862,10 @@
       "introduced_in": "v0.3.0",
       "category": "core"
     },
+    "ConditioningEmpty": {
+      "introduced_in": "v0.50.0",
+      "category": "extras"
+    },
     "ConditioningLoader": {
       "introduced_in": "v0.36.0",
       "category": "extras"
@@ -1417,6 +1422,10 @@
       "introduced_in": "v0.43.2",
       "category": "api"
     },
+    "ForecastCache": {
+      "introduced_in": "v0.50.0",
+      "category": "extras"
+    },
     "FrameInterpolate": {
       "introduced_in": "v0.20.0",
       "category": "extras"
@@ -1801,6 +1810,10 @@
       "introduced_in": "v0.38.1",
       "category": "api"
     },
+    "IdeogramLayerizeApi": {
+      "introduced_in": "v0.50.0",
+      "category": "api"
+    },
     "IdeogramPImage": {
       "introduced_in": "v0.29.2",
       "category": "api"
@@ -2025,6 +2038,10 @@
     },
     "Kandinsky5ImageToVideo": {
       "introduced_in": "v0.4.0",
+      "category": "extras"
+    },
+    "KandinskyImageSRScheduler": {
+      "introduced_in": "v0.50.0",
       "category": "extras"
     },
     "KarrasScheduler": {
@@ -3126,6 +3143,10 @@
     "Morphology": {
       "introduced_in": "v0.3.0",
       "category": "extras"
+    },
+    "MossImageNode": {
+      "introduced_in": "v0.50.0",
+      "category": "api"
     },
     "MultiGPU_Options": {
       "introduced_in": "v0.23.0",
@@ -4529,6 +4550,14 @@
       "introduced_in": "v0.20.2",
       "category": "api"
     },
+    "TopazVideoEnhanceV3": {
+      "introduced_in": "v0.50.0",
+      "category": "api"
+    },
+    "TopazVideoHyperion": {
+      "introduced_in": "v0.50.0",
+      "category": "api"
+    },
     "TorchCompileModel": {
       "introduced_in": "v0.3.0",
       "category": "extras"
@@ -5173,6 +5202,10 @@
     },
     "WeldVertices": {
       "introduced_in": "v0.34.0",
+      "category": "extras"
+    },
+    "YuE2EncodeAceMusicFlashAudioCodes": {
+      "introduced_in": "v0.50.0",
       "category": "extras"
     },
     "YuE2GenerateABC": {
