@@ -1,15 +1,15 @@
 {
-  "version": "2026.12.28",
-  "generated_at": "2026-12-28T09:18:40.994676",
+  "version": "2026.12.29",
+  "generated_at": "2026-12-29T09:09:27.385017",
   "stats": {
-    "packages": 9741,
+    "packages": 9760,
     "signatures": 71767,
     "total_nodes": 75083,
     "augmented": true,
-    "augmentation_date": "2026-12-28T09:18:43.714756",
+    "augmentation_date": "2026-12-29T09:09:30.127178",
     "nodes_from_manager": 44311,
     "nodes_from_community": 4,
-    "synthetic_packages": 2379
+    "synthetic_packages": 2378
   },
   "package_aliases": {
     "comfyui_ryanontheinside": "comfyui_ryanonyheinside"
@@ -164847,7 +164847,7 @@
     ],
     "EasyImageNodes_LoadImage::_": [
       {
-        "package_id": "manager_mengod_gh_comfyui_easy_image_nodes",
+        "package_id": "easy-image-nodes",
         "versions": [],
         "rank": 1,
         "source": "manager"
@@ -164855,7 +164855,7 @@
     ],
     "EasyImageNodes_LoadImagesFromFolder::_": [
       {
-        "package_id": "manager_mengod_gh_comfyui_easy_image_nodes",
+        "package_id": "easy-image-nodes",
         "versions": [],
         "rank": 1,
         "source": "manager"
@@ -164863,7 +164863,7 @@
     ],
     "EasyImageNodes_SaveImage::_": [
       {
-        "package_id": "manager_mengod_gh_comfyui_easy_image_nodes",
+        "package_id": "easy-image-nodes",
         "versions": [],
         "rank": 1,
         "source": "manager"
@@ -713069,7 +713069,7 @@
       "display_name": "ComfyUI-Frame-Interpolation",
       "description": "A custom node suite for Video Frame Interpolation in ComfyUI",
       "repository": "https://github.com/fannovel16/comfyui-frame-interpolation",
-      "github_stars": 1109,
+      "github_stars": 1113,
       "versions": {
         "1.0.11": {
           "version": "1.0.11",
@@ -713457,7 +713457,7 @@
       "display_name": "ComfyUI-HunyuanVideoWrapper",
       "description": "ComfyUI diffusers wrapper nodes for [a/HunyuanVideo](https://github.com/Tencent/HunyuanVideo)",
       "repository": "https://github.com/kijai/comfyui-hunyuanvideowrapper",
-      "github_stars": 2598,
+      "github_stars": 2596,
       "versions": {
         "1.0.8": {
           "version": "1.0.8",
@@ -714174,7 +714174,7 @@
       "display_name": "ComfyUI-Unload-Model",
       "description": "For unloading a model or all models, using the memory management that is already present in ComfyUI. Copied from [a/https://github.com/willblaschko/ComfyUI-Unload-Models](https://github.com/willblaschko/ComfyUI-Unload-Models) but without the unnecessary extra stuff.",
       "repository": "https://github.com/seanscripts/comfyui-unload-model",
-      "github_stars": 129,
+      "github_stars": 130,
       "versions": {
         "1.0.2": {
           "version": "1.0.2",
@@ -717780,7 +717780,7 @@
       "display_name": "ComfyUI-faster-whisper",
       "description": "Nodes to use [a/faster-whisper](https://github.com/SYSTRAN/faster-whisper) for transcription.",
       "repository": "https://github.com/jhj0517/comfyui-faster-whisper",
-      "github_stars": 24,
+      "github_stars": 25,
       "versions": {
         "1.0.0": {
           "version": "1.0.0",
@@ -717793,8 +717793,13 @@
       "display_name": "TTS Audio Suite",
       "description": "TTS Audio Suite - Universal multi-engine TTS extension for ComfyUI with unified architecture supporting IndexTTS 2/2.5, ChatterBox, Chatterbox Multilingual TTS (Official 23-Lang), F5-TTS, Higgs Audio 2, VibeVoice, and RVC engines. It has character voice management, SRT subtitle TTS support, and audio processing capabilities.",
       "repository": "https://github.com/diodiogod/tts-audio-suite",
-      "github_stars": 1318,
+      "github_stars": 1319,
       "versions": {
+        "6.3.6": {
+          "version": "6.3.6",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/diogod/tts_audio_suite/6.3.6/node.zip"
+        },
         "6.3.5": {
           "version": "6.3.5",
           "deprecated": false,
@@ -722324,8 +722329,13 @@
       "display_name": "comfyui-inpaint-nodes",
       "description": "Nodes for better inpainting with ComfyUI. Adds various ways to pre-process inpaint areas. Supports the Fooocus inpaint model, a small and flexible patch which can be applied to any SDXL checkpoint and will improve consistency when generating masked areas.",
       "repository": "https://github.com/acly/comfyui-inpaint-nodes",
-      "github_stars": 1264,
+      "github_stars": 1268,
       "versions": {
+        "1.6.0": {
+          "version": "1.6.0",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/acly/comfyui-inpaint-nodes/1.6.0/node.zip"
+        },
         "1.5.0": {
           "version": "1.5.0",
           "deprecated": false,
@@ -725040,7 +725050,7 @@
       "display_name": "ComfyUI-Custom-Scripts",
       "description": "Enhancements & experiments for ComfyUI, mostly focusing on UI features",
       "repository": "https://github.com/pythongosssss/comfyui-custom-scripts",
-      "github_stars": 3261,
+      "github_stars": 3265,
       "versions": {
         "1.2.5": {
           "version": "1.2.5",
@@ -725093,8 +725103,13 @@
       "display_name": "ComfyUI Inspire Pack",
       "description": "This extension provides various nodes to support Lora Block Weight, Regional Nodes, Backend Cache, Prompt Utils, List Utils, Noise(Seed) Utils, ... and the Impact Pack.",
       "repository": "https://github.com/ltdrdata/comfyui-inspire-pack",
-      "github_stars": 831,
+      "github_stars": 834,
       "versions": {
+        "1.29.0": {
+          "version": "1.29.0",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/drltdata/comfyui-inspire-pack/1.29.0/node.zip"
+        },
         "1.28.0": {
           "version": "1.28.0",
           "deprecated": false,
@@ -726966,7 +726981,7 @@
       "display_name": "ComfyUI-IC-Light",
       "description": "ComfyUI native nodes for IC-Light",
       "repository": "https://github.com/kijai/comfyui-ic-light",
-      "github_stars": 1167,
+      "github_stars": 1169,
       "versions": {
         "1.0.5": {
           "version": "1.0.5",
@@ -728634,7 +728649,7 @@
       "display_name": "comfyui-ultralytics-yolo",
       "description": "Nodes:Detect By Label.",
       "repository": "https://github.com/shadowcz007/comfyui-ultralytics-yolo",
-      "github_stars": 37,
+      "github_stars": 38,
       "versions": {}
     },
     "efficiency-nodes-comfyui": {
@@ -731421,7 +731436,7 @@
       "display_name": "comfyui-ollama",
       "description": "Custom ComfyUI Nodes for interacting with [a/Ollama](https://ollama.com/) using the [a/ollama python client](https://github.com/ollama/ollama-python).\nIntegrate the power of LLMs into CompfyUI workflows easily.",
       "repository": "https://github.com/stavsap/comfyui-ollama",
-      "github_stars": 882,
+      "github_stars": 883,
       "versions": {
         "2.1.0": {
           "version": "2.1.0",
@@ -732531,7 +732546,7 @@
       "display_name": "ComfyUI-AutomaticCFG",
       "description": "My own version 'from scratch' of a self-rescaling CFG. It isn't much but it's honest work.\nTLDR: set your CFG at 8 to try it. No burned images and artifacts anymore. CFG is also a bit more sensitive because it's a proportion around 8. Low scale like 4 also gives really nice results since your CFG is not the CFG anymore. Also in general even with relatively low settings it seems to improve the quality.",
       "repository": "https://github.com/extraltodeus/comfyui-automaticcfg",
-      "github_stars": 433,
+      "github_stars": 434,
       "versions": {
         "1.0.0": {
           "version": "1.0.0",
@@ -734104,7 +734119,7 @@
       "display_name": "comfyui-prompt-reader-node",
       "description": "The ultimate solution for managing image metadata and multi-tool compatibility. ComfyUI node version of the SD Prompt Reader.",
       "repository": "https://github.com/receyuki/comfyui-prompt-reader-node",
-      "github_stars": 467,
+      "github_stars": 466,
       "versions": {
         "1.3.4": {
           "version": "1.3.4",
@@ -734134,7 +734149,7 @@
       "display_name": "ComfyUI-VideoHelperSuite",
       "description": "Nodes related to video workflows",
       "repository": "https://github.com/kosinkadink/comfyui-videohelpersuite",
-      "github_stars": 1973,
+      "github_stars": 1987,
       "versions": {
         "1.7.11": {
           "version": "1.7.11",
@@ -743858,7 +743873,7 @@
       "display_name": "ComfyUI Profiler",
       "description": "Calculate the execution time of all nodes.",
       "repository": "https://github.com/tzwm/comfyui-profiler",
-      "github_stars": 170,
+      "github_stars": 171,
       "versions": {}
     },
     "was-node-suite-comfyui": {
@@ -745275,7 +745290,7 @@
       "display_name": "AnimateDiff",
       "description": "AnimateDiff integration for ComfyUI, adapts from sd-webui-animatediff.\n[w/You only need to download one of [a/mm_sd_v14.ckpt](https://huggingface.co/guoyww/animatediff/resolve/main/mm_sd_v14.ckpt) | [a/mm_sd_v15.ckpt](https://huggingface.co/guoyww/animatediff/resolve/main/mm_sd_v15.ckpt). Put the model weights under %%ComfyUI/custom_nodes/comfyui-animatediff/models%%. DO NOT change model filename.]",
       "repository": "https://github.com/artventurex/comfyui-animatediff",
-      "github_stars": 745,
+      "github_stars": 746,
       "versions": {}
     },
     "comfyui-anime-seg": {
@@ -746298,7 +746313,7 @@
       "display_name": "comfyui-portrait-master",
       "description": "ComfyUI Portrait Master. A node designed to help AI image creators to generate prompts for human portraits.",
       "repository": "https://github.com/florestefano1975/comfyui-portrait-master",
-      "github_stars": 1251,
+      "github_stars": 1255,
       "versions": {}
     },
     "comfyui-previewlatent": {
@@ -746600,7 +746615,7 @@
       "display_name": "ComfyUI-TCD-scheduler",
       "description": "ComfyUI Custom Sampler nodes that implement Zheng et al.'s Trajectory Consistency Distillation based on [a/https://mhh0318.github.io/tcd](https://mhh0318.github.io/tcd)",
       "repository": "https://github.com/dfl/comfyui-tcd-scheduler",
-      "github_stars": 83,
+      "github_stars": 84,
       "versions": {}
     },
     "comfyui-undistort": {
@@ -746667,7 +746682,7 @@
       "display_name": "ComfyUI-AdvancedLivePortrait",
       "description": "AdvancedLivePortrait with Facial expression editor",
       "repository": "https://github.com/powerhouseman/comfyui-advancedliveportrait",
-      "github_stars": 2702,
+      "github_stars": 2703,
       "versions": {
         "1.0.0": {
           "version": "1.0.0",
@@ -750608,7 +750623,7 @@
       "display_name": "Character Face Swap",
       "description": "Character face swap with LoRA and embeddings.",
       "repository": "https://github.com/artbot2023/characterfaceswap",
-      "github_stars": 104,
+      "github_stars": 103,
       "versions": {}
     },
     "ComfyUI-Qwen": {
@@ -750663,7 +750678,7 @@
       "display_name": "AIRedoon",
       "description": "NODES:AIRedoon Qwen Model Loader, AIRedoon Translator, AIRedoon Image Caption, AIRedoon LoRA Stack, AIRedoon Image RGBA2RGB, AIRedoon Preview Text, AIRedoon Save Text, ...\nRedoonAi Tool Kit",
       "repository": "https://github.com/purpen/comfyui-airedoon",
-      "github_stars": 9,
+      "github_stars": 10,
       "versions": {}
     },
     "comfyuidepthestimation": {
@@ -750953,7 +750968,7 @@
       "display_name": "Comfy-Photoshop-SD",
       "description": "Nodes: load Image with metadata, get config data, load image from base64 string, Load Loras From Prompt, Generate Latent Noise, Combine Two Latents Into Batch, General Purpose Controlnet Unit, ControlNet Script, Content Mask Latent, Auto-Photoshop-SD Seed, Expand and Blur the Mask",
       "repository": "https://github.com/abdullahalfaraj/comfy-photoshop-sd",
-      "github_stars": 323,
+      "github_stars": 324,
       "versions": {}
     },
     "drawthings-grpc": {
@@ -752671,7 +752686,7 @@
       "display_name": "comfyui-photoshop",
       "description": "Powerfull bridge to Photoshop by NimaNzrii",
       "repository": "https://github.com/nimanzrii/comfyui-photoshop",
-      "github_stars": 1818,
+      "github_stars": 1822,
       "versions": {}
     },
     "comfyui-et_dynamicprompts": {
@@ -752965,7 +752980,7 @@
       "display_name": "VideoX-Fun",
       "description": "VideoX-Fun is a video generation pipeline that can be used to generate AI images and videos, as well as to train baseline and Lora models for Diffusion Transformer. We support direct prediction from pre-trained baseline models to generate videos with different resolutions, durations, and FPS. Additionally, we also support users in training their own baseline and Lora models to perform specific style transformations.",
       "repository": "https://github.com/aigc-apps/videox-fun",
-      "github_stars": 2372,
+      "github_stars": 2373,
       "versions": {
         "1.0.1": {
           "version": "1.0.1",
@@ -753141,7 +753156,7 @@
       "display_name": "comfyui-portrait-master-zh-cn",
       "description": "ComfyUI Portrait Master \u7b80\u4f53\u4e2d\u6587\u7248.",
       "repository": "https://github.com/zho-zho-zho/comfyui-portrait-master-zh-cn",
-      "github_stars": 1809,
+      "github_stars": 1810,
       "versions": {}
     },
     "comfyui_davcha": {
@@ -755059,7 +755074,7 @@
       "display_name": "ComfyUI-ColorshiftColor",
       "description": "This is a custom node for ComfyUI.\nIt reduces colors based on a specified number and allows for adjustments to hue, saturation, and brightness.\nFeatures:Each parameter can be set to random, You can toggle masking (not changing colors) using color numbers, Mask inversion can also be toggled on or off.",
       "repository": "https://github.com/852wa/comfyui-colorshiftcolor",
-      "github_stars": 56,
+      "github_stars": 57,
       "versions": {
         "1.3.0": {
           "version": "1.3.0",
@@ -757356,7 +757371,7 @@
       "display_name": "ComfyUI-EbSynth",
       "description": "Run EbSynth, Fast Example-based Image Synthesis and Style Transfer, in ComfyUI.",
       "repository": "https://github.com/fuoum/comfyui-ebsynth",
-      "github_stars": 114,
+      "github_stars": 115,
       "versions": {
         "1.0.0": {
           "version": "1.0.0",
@@ -757504,8 +757519,13 @@
       "display_name": "comfyui-tooling-nodes",
       "description": "Provides nodes and server API extensions geared towards using ComfyUI as a backend for external tools.",
       "repository": "https://github.com/acly/comfyui-tooling-nodes",
-      "github_stars": 685,
+      "github_stars": 686,
       "versions": {
+        "3.5.0": {
+          "version": "3.5.0",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/acly/comfyui-tooling-nodes/3.5.0/node.zip"
+        },
         "3.4.0": {
           "version": "3.4.0",
           "deprecated": false,
@@ -758648,7 +758668,7 @@
       "display_name": "ComfyUI-LivePortraitKJ",
       "description": "Nodes for [a/LivePortrait](https://github.com/KwaiVGI/LivePortrait)",
       "repository": "https://github.com/kijai/comfyui-liveportraitkj",
-      "github_stars": 2215,
+      "github_stars": 2216,
       "versions": {
         "1.1.0": {
           "version": "1.1.0",
@@ -759498,7 +759518,7 @@
       "display_name": "ComfyUI-IC-Light-Native",
       "description": "ComfyUI native implementation of [a/IC-Light](https://github.com/lllyasviel/IC-Light).",
       "repository": "https://github.com/huchenlei/comfyui-ic-light-native",
-      "github_stars": 649,
+      "github_stars": 650,
       "versions": {
         "1.0.1": {
           "version": "1.0.1",
@@ -761233,7 +761253,7 @@
       "display_name": "ComfyUI Queue Manager",
       "description": "An extension supporting more streamlined prompt queue management.",
       "repository": "https://github.com/quietnoise/comfyui_queue_manager",
-      "github_stars": 65,
+      "github_stars": 64,
       "versions": {
         "0.2.1": {
           "version": "0.2.1",
@@ -764597,7 +764617,7 @@
       "display_name": "ComfyUI-mape-Helpers",
       "description": "Multi-monitor image preview, Variable Assigment/Wireless Nodes, Prompt Tweaking, Command Palette, Pinned favourite nodes, Node navigation, Fuzzy search, Node time tracking, Organizing and Error management. For more info visit: [a/https://comfyui.ma.pe/](https://comfyui.ma.pe/)",
       "repository": "https://github.com/mape/comfyui-mape-helpers",
-      "github_stars": 183,
+      "github_stars": 184,
       "versions": {
         "0.5.1": {
           "version": "0.5.1",
@@ -765356,7 +765376,7 @@
       "display_name": "D2-nodes-ComfyUI",
       "description": "This is a collection of custom nodes that make ComfyUI slightly more convenient.",
       "repository": "https://github.com/da2el-ai/d2-nodes-comfyui",
-      "github_stars": 74,
+      "github_stars": 76,
       "versions": {
         "43.1.2": {
           "version": "43.1.2",
@@ -766439,7 +766459,7 @@
       "display_name": "ComfyUI-Anyline",
       "description": "A Fast, Accurate, and Detailed Line Detection Preprocessor.\nAnyline is a ControlNet line preprocessor that accurately extracts object edges, image details, and textual content from most images. Users can input any type of image to quickly obtain line drawings with clear edges, sufficient detail preservation, and high fidelity text, which are then used as input for conditional generation in Stable Diffusion.",
       "repository": "https://github.com/themistoai/comfyui-anyline",
-      "github_stars": 498,
+      "github_stars": 499,
       "versions": {
         "1.0.0": {
           "version": "1.0.0",
@@ -766634,7 +766654,7 @@
       "display_name": "ComfyUI-LumaAI-API",
       "description": "This custom node allows you to use the LumaAI API.",
       "repository": "https://github.com/lumalabs/comfyui-lumaai-api",
-      "github_stars": 217,
+      "github_stars": 218,
       "versions": {
         "1.1.1": {
           "version": "1.1.1",
@@ -767573,7 +767593,7 @@
       "display_name": "ComfyUI-Animation_Nodes_and_Workflows",
       "description": "These are nodes and workflows that can facilitate the creation of animations and video compilations.",
       "repository": "https://github.com/isi-dev/comfyui-animation_nodes_and_workflows",
-      "github_stars": 34,
+      "github_stars": 35,
       "versions": {
         "1.0.0": {
           "version": "1.0.0",
@@ -767586,7 +767606,7 @@
       "display_name": "ComfyUI-PixydustQuantizer",
       "description": "Pixydust Quantizer is a custom node extension for ComfyUI that allows for the simplified recreation of tile patterns used in 1990s 16-color PC graphics, offering advanced color quantization and palette optimization features.Additionally, it includes a CRT-like effect node that mimics the phosphor glow and slight color bleeding of old CRT displays, adding a nostalgic aesthetic.With version 2.0.0, it now supports batch image processing, enabling efficient handling of video frames and image sequences.",
       "repository": "https://github.com/sousakujikken/comfyui-pixydustquantizer",
-      "github_stars": 35,
+      "github_stars": 36,
       "versions": {
         "2.1.0": {
           "version": "2.1.0",
@@ -769953,7 +769973,7 @@
       "display_name": "ComfyUI-RecraftAI",
       "description": "Recraft AI API Custom Nodes",
       "repository": "https://github.com/recraft-ai/comfyui-recraftai",
-      "github_stars": 76,
+      "github_stars": 77,
       "versions": {
         "1.0.4": {
           "version": "1.0.4",
@@ -773333,7 +773353,7 @@
       "display_name": "ComfyUI-LayerDivider",
       "description": "ComfyUI LayerDivider is custom nodes that generating layered psd files inside ComfyUI[w/Please follow readme and run install_windows_portable_win_py311_cu121 for ComfyUI embedded python.]",
       "repository": "https://github.com/jtydhr88/comfyui-layerdivider",
-      "github_stars": 123,
+      "github_stars": 124,
       "versions": {
         "1.0.1": {
           "version": "1.0.1",
@@ -775293,7 +775313,7 @@
       "display_name": "ComfyUI-BadmanNodes",
       "description": "Utility nodes including ImageBlend, Math, Strings, Color tools (LAB transfer, Color Match w/ presets, Chroma Clean), Wildcard Processor, Latent Noise Mask, Tiled Background Removal, and WAN Three Frame To Video for keyframe-based video generation",
       "repository": "https://github.com/mariuskm/comfyui-badmannodes",
-      "github_stars": 4,
+      "github_stars": 5,
       "versions": {
         "1.3.0": {
           "version": "1.3.0",
@@ -777434,7 +777454,7 @@
       "display_name": "ComfyUI-disty-Flow",
       "description": "Flow is a custom node designed to provide a more user-friendly interface for ComfyUI by acting as an alternative user interface for running workflows. It is not a replacement for workflow creation.\nFlow is currently in the early stages of development, so expect bugs and ongoing feature enhancements. With your support and feedback, Flow will settle into a steady stream.",
       "repository": "https://github.com/distyapps/comfyui-disty-flow",
-      "github_stars": 571,
+      "github_stars": 572,
       "versions": {
         "1.0.0": {
           "version": "1.0.0",
@@ -779535,7 +779555,7 @@
       "display_name": "IF_VideoPrompts",
       "description": "ComfyUI extension for video-based prompting and processing with support for various models and video processing capabilities",
       "repository": "https://github.com/if-ai/comfyui-if_videoprompts",
-      "github_stars": 59,
+      "github_stars": 60,
       "versions": {
         "0.1.7": {
           "version": "0.1.7",
@@ -782216,7 +782236,7 @@
       "display_name": "ComfyUI_Prompt-All-In-One",
       "description": "Prompt Generator for Video, Audio, Image, and Text. A node for ComfyUI. Including Deepseek, Alibaba Cloud Qwen, Google Gemini, and locally selected models, etc.",
       "repository": "https://github.com/billwuhao/comfyui_prompt-all-in-one",
-      "github_stars": 59,
+      "github_stars": 58,
       "versions": {
         "2.0.2": {
           "version": "2.0.2",
@@ -782359,7 +782379,7 @@
       "display_name": "ComfyUI-TangoFlux",
       "description": "ComfyUI Custom Nodes for 'TangoFlux: Super Fast and Faithful Text to Audio Generation with Flow Matching'. This generates high-quality 44.1kHz audio up to 30 seconds using just a text prompt.",
       "repository": "https://github.com/lucipherdev/comfyui-tangoflux",
-      "github_stars": 109,
+      "github_stars": 108,
       "versions": {
         "2.0.0": {
           "version": "2.0.0",
@@ -782713,7 +782733,7 @@
       "display_name": "ComfyUI-ComfyCouple",
       "description": "If you want to draw two different characters together without blending their features, so you could try to check out this custom node.",
       "repository": "https://github.com/danand/comfyui-comfycouple",
-      "github_stars": 100,
+      "github_stars": 99,
       "versions": {
         "0.1.4": {
           "version": "0.1.4",
@@ -784142,7 +784162,7 @@
       "display_name": "ComfyUI-BiRefNet",
       "description": "Bilateral Reference Network achieves SOTA result in multi Salient Object Segmentation dataset, this repo pack BiRefNet as ComfyUI nodes, and make this SOTA model easier use for everyone.",
       "repository": "https://github.com/viperyl/comfyui-birefnet",
-      "github_stars": 315,
+      "github_stars": 317,
       "versions": {
         "1.0.0": {
           "version": "1.0.0",
@@ -784533,6 +784553,11 @@
       "repository": "https://github.com/christian-byrne/img2txt-comfyui-nodes",
       "github_stars": 100,
       "versions": {
+        "1.2.2": {
+          "version": "1.2.2",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/christian-byrne/img2txt-comfyui-nodes/1.2.2/node.zip"
+        },
         "1.2.1": {
           "version": "1.2.1",
           "deprecated": false,
@@ -785715,6 +785740,11 @@
       "repository": "https://github.com/lucafoscili/lf-nodes",
       "github_stars": 36,
       "versions": {
+        "6.0.0": {
+          "version": "6.0.0",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/lucafoscili/lf-nodes/6.0.0/node.zip"
+        },
         "5.5.0": {
           "version": "5.5.0",
           "deprecated": false,
@@ -788705,7 +788735,7 @@
       "display_name": "comfyui-deepseek",
       "description": "nodes for deepseek api",
       "repository": "https://github.com/yanhuifair/comfyui-deepseek",
-      "github_stars": 4,
+      "github_stars": 3,
       "versions": {
         "1.0.9": {
           "version": "1.0.9",
@@ -788917,7 +788947,7 @@
       "display_name": "ComfyUI-Kolors-MZ",
       "description": "Implementation of Kolors on ComfyUI\nReference from [a/https://github.com/kijai/ComfyUI-KwaiKolorsWrapper](https://github.com/kijai/ComfyUI-KwaiKolorsWrapper)\nUsing ComfyUI Native Sampling",
       "repository": "https://github.com/minuszoneai/comfyui-kolors-mz",
-      "github_stars": 573,
+      "github_stars": 574,
       "versions": {
         "2.0.0": {
           "version": "2.0.0",
@@ -790765,7 +790795,7 @@
       "display_name": "ComfyUI-IDM-VTON",
       "description": "ComfyUI adaptation of [a/IDM-VTON](https://github.com/yisol/IDM-VTON) for virtual try-on.",
       "repository": "https://github.com/temryl/comfyui-idm-vton",
-      "github_stars": 599,
+      "github_stars": 600,
       "versions": {
         "1.0.1": {
           "version": "1.0.1",
@@ -792500,7 +792530,7 @@
       "display_name": "ComfyUI-seamless-tiling",
       "description": "Node for generating seamless textures, based on similar setting from A1111.",
       "repository": "https://github.com/spinagon/comfyui-seamless-tiling",
-      "github_stars": 298,
+      "github_stars": 299,
       "versions": {
         "1.0.0": {
           "version": "1.0.0",
@@ -792557,7 +792587,7 @@
       "display_name": "ComfyUI-GlifNodes",
       "description": "Custom set of nodes used by glif.app. With glif you can build ai apps that are powered by custom comfy workflows.",
       "repository": "https://github.com/glifxyz/comfyui-glifnodes",
-      "github_stars": 64,
+      "github_stars": 65,
       "versions": {
         "1.0.2": {
           "version": "1.0.2",
@@ -792732,7 +792762,7 @@
       "display_name": "ComfyUI-AdvancedTiling",
       "description": "Advanced tiling of various shapes for ComfyUI",
       "repository": "https://github.com/josefkuchar/comfyui-advancedtiling",
-      "github_stars": 19,
+      "github_stars": 20,
       "versions": {
         "1.0.0": {
           "version": "1.0.0",
@@ -792997,7 +793027,7 @@
       "display_name": "ComfyUI-DynamiCrafterWrapper",
       "description": "Wrapper nodes to use Dynami/ToonCrafter image2video and frame interpolation models in ComfyUI",
       "repository": "https://github.com/kijai/comfyui-dynamicrafterwrapper",
-      "github_stars": 677,
+      "github_stars": 679,
       "versions": {
         "1.0.3": {
           "version": "1.0.3",
@@ -793205,7 +793235,7 @@
       "display_name": "WeiLin-Comfyui-Tools",
       "description": "\u8ba9\u4f60\u5728 ComfyUI \u4e2d\u5feb\u6377\u7684\u4f7f\u7528\u63d0\u793a\u8bcd\u5de5\u5177 Quickly use the prompt word tool in ComfyUI",
       "repository": "https://github.com/weilin9999/weilin-comfyui-tools",
-      "github_stars": 569,
+      "github_stars": 574,
       "versions": {
         "0.0.80": {
           "version": "0.0.80",
@@ -794689,7 +794719,7 @@
       "display_name": "ComfyUI-MotionDiff",
       "description": "Implementation of 4DHuman, MDM, MotionDiffuse and ReMoDiffuse into ComfyUI.",
       "repository": "https://github.com/fannovel16/comfyui-motiondiff",
-      "github_stars": 209,
+      "github_stars": 210,
       "versions": {
         "1.0.1": {
           "version": "1.0.1",
@@ -795042,7 +795072,7 @@
       "display_name": "ComfyUI-Book-Tools",
       "description": "ComfyUI-Book-Tools is a set o new nodes for ComfyUI that allows users to easily add text overlays to images within their ComfyUI projects. This Node leverages Python Imaging Library (PIL) and PyTorch to dynamically render text on images, supporting a wide range of customization options including font size, alignment, color, and padding. Loop with any parameters (*), prompt batch schedule with prompt selector, end queue for automatic ending current queue.",
       "repository": "https://github.com/big-idea-technology/comfyui-book-tools",
-      "github_stars": 40,
+      "github_stars": 41,
       "versions": {
         "1.2.0": {
           "version": "1.2.0",
@@ -795283,7 +795313,7 @@
       "display_name": "ComfyUI-Molmo",
       "description": "Use of the molmo model.Generate detailed image descriptions and analysis using Molmo models in ComfyUI.",
       "repository": "https://github.com/cy-chenyue/comfyui-molmo",
-      "github_stars": 141,
+      "github_stars": 142,
       "versions": {
         "1.0.10": {
           "version": "1.0.10",
@@ -796868,7 +796898,7 @@
       "display_name": "ComfyUI-3D-Pack",
       "description": "Make ComfyUI generates 3D assets as good & convenient as it generates image/video!",
       "repository": "https://github.com/mrforexample/comfyui-3d-pack",
-      "github_stars": 3959,
+      "github_stars": 3961,
       "versions": {
         "0.1.6": {
           "version": "0.1.6",
@@ -802433,7 +802463,7 @@
       "display_name": "ComfyUI-Interactive",
       "description": "Nodes that allow making the UI interactive, with selectors and switches, etc.. Enables selecting across multiple options with the click of a button to move a workflow forward.",
       "repository": "https://github.com/lquesada/comfyui-interactive",
-      "github_stars": 54,
+      "github_stars": 55,
       "versions": {
         "1.0.6": {
           "version": "1.0.6",
@@ -804786,7 +804816,7 @@
       "display_name": "PixelOE",
       "description": "Detail-Oriented Pixelization based on Contrast-Aware Outline Expansion.",
       "repository": "https://github.com/kohakublueleaf/pixeloe",
-      "github_stars": 631,
+      "github_stars": 633,
       "versions": {
         "1.0.0": {
           "version": "1.0.0",
@@ -805840,6 +805870,11 @@
       "repository": "https://github.com/apexartist/comfyui-apex-artist",
       "github_stars": 8,
       "versions": {
+        "2.10.0": {
+          "version": "2.10.0",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/apex/comfyui-apex-artist/2.10.0/node.zip"
+        },
         "2.9.0": {
           "version": "2.9.0",
           "deprecated": false,
@@ -806918,7 +806953,7 @@
       "display_name": "ComfyUI RvTools",
       "description": "ComfyUI nodes for model loading, sampling, routing, image editing and detection. Draft prompts with Smart LM, build photo series in Character Studio, plan cuts in Video Timeline Creator, sync captions to audio and migrate older workflows.",
       "repository": "https://github.com/r-vage/comfyui-rvtools",
-      "github_stars": 0,
+      "github_stars": 1,
       "versions": {
         "3.0.0": {
           "version": "3.0.0",
@@ -809787,7 +809822,7 @@
       "display_name": "ComfyUI-QwenVL",
       "description": "ComfyUI-QwenVL custom node: Integrates the Qwen-VL series, including Qwen2.5-VL, Qwen3-VL, Qwen3.5-VL, Qwen3.6-VL (MoE), and Qwen3.8-VL, with GGUF support for advanced multimodal AI in text generation, image understanding, and video analysis.",
       "repository": "https://github.com/1038lab/comfyui-qwenvl",
-      "github_stars": 944,
+      "github_stars": 950,
       "versions": {
         "2.4.0": {
           "version": "2.4.0",
@@ -810393,7 +810428,7 @@
       "display_name": "VNCCS - Visual Novel Character Creation Suite",
       "description": "VNCCS - Visual Novel Character Creation Suite",
       "repository": "https://github.com/ahekot/comfyui_vnccs",
-      "github_stars": 1851,
+      "github_stars": 1862,
       "versions": {
         "3.4.6": {
           "version": "3.4.6",
@@ -811454,7 +811489,7 @@
       "display_name": "ComfyUI-WanAnimatePreprocess",
       "description": "ComfyUI nodes for WanAnimate input processing",
       "repository": "https://github.com/kijai/comfyui-wananimatepreprocess",
-      "github_stars": 559,
+      "github_stars": 562,
       "versions": {
         "1.0.3": {
           "version": "1.0.3",
@@ -813241,6 +813276,11 @@
       "repository": "https://github.com/ussoewwin/comfyui-qwenimageloraloader",
       "github_stars": 344,
       "versions": {
+        "3.0.1": {
+          "version": "3.0.1",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/ussoewwin/ComfyUI-QwenImageLoraLoader/3.0.1/node.zip"
+        },
         "3.0.0": {
           "version": "3.0.0",
           "deprecated": false,
@@ -818826,7 +818866,7 @@
       "display_name": "ComfyUI-Simple_Readable_Metadata-SG",
       "description": "View Image Metadata of ComfyUI as well as of ForgeUI or Automatic 1111 generated images in Easily Readable Format",
       "repository": "https://github.com/shammig/comfyui-simple_readable_metadata-sg",
-      "github_stars": 68,
+      "github_stars": 67,
       "versions": {
         "2.5.4": {
           "version": "2.5.4",
@@ -819843,6 +819883,16 @@
       "repository": "https://github.com/bulldog68/comfyui_fmj_sp",
       "github_stars": 2,
       "versions": {
+        "1.16.1": {
+          "version": "1.16.1",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/bulldog68/ComfyUI_FMJ_SP/1.16.1/node.zip"
+        },
+        "1.16.0": {
+          "version": "1.16.0",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/bulldog68/ComfyUI_FMJ_SP/1.16.0/node.zip"
+        },
         "1.15.0": {
           "version": "1.15.0",
           "deprecated": false,
@@ -821281,6 +821331,11 @@
       "repository": "https://github.com/rookiestar28/comfyui_text_processor",
       "github_stars": 20,
       "versions": {
+        "1.12.0": {
+          "version": "1.12.0",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/rookiestar/text_processor/1.12.0/node.zip"
+        },
         "1.10.0": {
           "version": "1.10.0",
           "deprecated": false,
@@ -825530,7 +825585,7 @@
       "display_name": "Draw Things for ComfyUI",
       "description": "The official Draw Things extension for ComfyUI. Sends image-generation requests to Draw Things over gRPC. Supports Bridge Mode for DT+ cloud and local model execution.",
       "repository": "https://github.com/drawthingsai/draw-things-comfyui",
-      "github_stars": 44,
+      "github_stars": 45,
       "versions": {
         "2.0.1": {
           "version": "2.0.1",
@@ -831580,7 +831635,7 @@
       "display_name": "ComfyUI-Wildcards-rework",
       "description": "Powerful ComfyUI custom node for dynamic prompt generation using wildcards and bracket expressions, enabling infinite variations with weighted selection, multi-picks, and nested expansion support.",
       "repository": "https://github.com/aria1th/comfyui-wildcards-rework",
-      "github_stars": 4,
+      "github_stars": 5,
       "versions": {
         "1.0.2": {
           "version": "1.0.2",
@@ -831957,6 +832012,16 @@
       "repository": "https://github.com/enragedantelope/ea_lmstudio",
       "github_stars": 28,
       "versions": {
+        "2.4.6": {
+          "version": "2.4.6",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/enragedantelope/EA_LMStudio/2.4.6/node.zip"
+        },
+        "2.4.5": {
+          "version": "2.4.5",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/enragedantelope/EA_LMStudio/2.4.5/node.zip"
+        },
         "2.4.4": {
           "version": "2.4.4",
           "deprecated": false,
@@ -837682,7 +837747,7 @@
       "display_name": "ComfyUI-Prompt-Manager",
       "description": "A comprehensive prompt management system for ComfyUI that saves complete workflow recipes including prompts, LoRAs, and their settings. Features AI-powered prompt generation, prompt extraction from ComfyUI/A1111 images and videos, and Dual LoRA Stack support for Wan workflows.",
       "repository": "https://github.com/franckyb/comfyui-prompt-manager",
-      "github_stars": 180,
+      "github_stars": 181,
       "versions": {
         "3.1.0": {
           "version": "3.1.0",
@@ -838018,7 +838083,7 @@
       "display_name": "VNCCS - Collection of utility nodes",
       "description": "VNCCS utility nodes: Pose Studio, UniCanvas, and 3D Factory.",
       "repository": "https://github.com/ahekot/comfyui_vnccs_utils",
-      "github_stars": 1263,
+      "github_stars": 1271,
       "versions": {
         "0.7.13": {
           "version": "0.7.13",
@@ -838732,7 +838797,7 @@
       "display_name": "ComfyUI Storyboard",
       "description": "A modern, powerful, and easy-to-use Storyboard extension for ComfyUI.",
       "repository": "https://github.com/colorai/comfyui-storyboard",
-      "github_stars": 76,
+      "github_stars": 77,
       "versions": {
         "1.0.1": {
           "version": "1.0.1",
@@ -839767,6 +839832,16 @@
       "repository": "https://github.com/majoorwaldi/comfyui-majoor-assetsmanager",
       "github_stars": 150,
       "versions": {
+        "2.6.2": {
+          "version": "2.6.2",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/majoor-waldi/majoor-assetsmanager/2.6.2/node.zip"
+        },
+        "2.6.1": {
+          "version": "2.6.1",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/majoor-waldi/majoor-assetsmanager/2.6.1/node.zip"
+        },
         "2.6.0": {
           "version": "2.6.0",
           "deprecated": false,
@@ -840542,10 +840617,15 @@
     },
     "UI-Decorators": {
       "display_name": "UI-Decorators",
-      "description": "UI Decorators is a set of 4 nodes to enhance frontside SubGraph usability and organization.All node widgets are linkable and promotable from the SubGraph canvas.",
+      "description": "UI Decorators is a set of 4 nodes to enhance frontside SubGraph usability and organization. All node widgets are linkable and promotable from the SubGraph canvas.",
       "repository": "https://github.com/pixelpainter/ui-decorators",
       "github_stars": 14,
       "versions": {
+        "1.1.1": {
+          "version": "1.1.1",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/pixelpainter/UI-Decorators/1.1.1/node.zip"
+        },
         "1.1.0": {
           "version": "1.1.0",
           "deprecated": false,
@@ -842502,7 +842582,7 @@
       "display_name": "ComfyUI-Metadata-Extractor",
       "description": "A powerful ComfyUI custom node that extracts workflow metadata from PNG images and video files generated by ComfyUI.",
       "repository": "https://github.com/ai-joe-git/comfyui-metadata-extractor",
-      "github_stars": 8,
+      "github_stars": 9,
       "versions": {
         "1.0.0": {
           "version": "1.0.0",
@@ -850639,7 +850719,7 @@
       "display_name": "ComfyUI-CustomNodePacks",
       "description": "Code2Collapse's core ComfyUI pack: mask editing and segmentation (MaskEditControl, Image Mask Editor, SAM 1/2/3, matting, mask placement), C2C Vault protected subgraphs, Folder Incrementer versioned output, C2C video load/save, render farm and multi-GPU split, Magnific API nodes, frequency/grain, tiled refinement, layer effects and model analysis.",
       "repository": "https://github.com/code2collapse/comfyui-customnodepacks",
-      "github_stars": 59,
+      "github_stars": 60,
       "versions": {
         "2.2.0": {
           "version": "2.2.0",
@@ -852161,7 +852241,7 @@
       "display_name": "NKD Sigmas Curve",
       "description": "Interactive sigma schedule editor for ComfyUI \u2014 NURBS spline curve widget",
       "repository": "https://github.com/nekodificador/comfyui-nkd-sigmas-curve",
-      "github_stars": 78,
+      "github_stars": 79,
       "versions": {
         "1.6.3": {
           "version": "1.6.3",
@@ -854522,7 +854602,7 @@
       "display_name": "ComfyUI Nvidia VFX Nodes",
       "description": "ComfyUI nodes for VFX professionals\nThis extension provides GPU-accelerated nodes powered by Nvidia RTX technology, including super resolution, frame generation and SDR-to-HDR conversion.",
       "repository": "https://github.com/comfy-org/comfyui_nvidia_vfx_nodes",
-      "github_stars": 788,
+      "github_stars": 793,
       "versions": {
         "0.2.1": {
           "version": "0.2.1",
@@ -855976,7 +856056,7 @@
       "display_name": "ZhiAI Nodes",
       "description": "A 52-node ComfyUI toolkit: multi-engine translation, prompt and tag/preset pickers, text utilities, LoRA stack management, image and video tools, local and online vision LLM nodes, hardware monitoring, and a built-in English/Chinese UI.",
       "repository": "https://github.com/zhihui6/zhiai_nodes_comfyui",
-      "github_stars": 186,
+      "github_stars": 187,
       "versions": {
         "2.1.0": {
           "version": "2.1.0",
@@ -858692,6 +858772,16 @@
       "repository": "https://github.com/majoorwaldi/comfyui-majoor-imageops",
       "github_stars": 14,
       "versions": {
+        "0.8.2": {
+          "version": "0.8.2",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/majoor-waldi/majoor-imageops/0.8.2/node.zip"
+        },
+        "0.8.1": {
+          "version": "0.8.1",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/majoor-waldi/majoor-imageops/0.8.1/node.zip"
+        },
         "0.8.0": {
           "version": "0.8.0",
           "deprecated": false,
@@ -860391,7 +860481,7 @@
       "display_name": "Batch Folder Tools",
       "description": "Batch folder processing nodes for ComfyUI \u2014 iterate a folder of images or videos through any workflow. Load sequentially, extract video frames, save text outputs, auto-loop with one click. Resume interrupted batches instantly.",
       "repository": "https://github.com/hodgemann/comfyui-batchfoldertools",
-      "github_stars": 8,
+      "github_stars": 9,
       "versions": {
         "0.8.0": {
           "version": "0.8.0",
@@ -861078,7 +861168,7 @@
       "display_name": "ComfyUI Darkroom",
       "description": "Professional color grading & film emulation suite: 59 nodes, 161 film stocks, 35 spectral neg\u00d7print LUTs, 102 lens profiles, handheld long-exposure shake integration, simulated water refraction through exact Snell, procedural film rebate borders, chain-polarity film damage and path-length light leaks, physically derived halation, reference-driven Color Match, Histogram + Vectorscope, full CMYK print workflow, LUT export, ACES, RAW decode with Adobe DCP",
       "repository": "https://github.com/jeremielouvaert/comfyui-darkroom",
-      "github_stars": 143,
+      "github_stars": 146,
       "versions": {
         "1.31.1": {
           "version": "1.31.1",
@@ -863358,6 +863448,21 @@
       "repository": "https://github.com/kantan-kanto/comfyui-scriptflow",
       "github_stars": 2,
       "versions": {
+        "1.3.9": {
+          "version": "1.3.9",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/kantan-kanto/ComfyUI-ScriptFlow/1.3.9/node.zip"
+        },
+        "1.3.8": {
+          "version": "1.3.8",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/kantan-kanto/ComfyUI-ScriptFlow/1.3.8/node.zip"
+        },
+        "1.3.7": {
+          "version": "1.3.7",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/kantan-kanto/ComfyUI-ScriptFlow/1.3.7/node.zip"
+        },
         "1.3.6": {
           "version": "1.3.6",
           "deprecated": false,
@@ -865619,7 +865724,7 @@
       "display_name": "ComfyUI-See-through",
       "description": "ComfyUI nodes for See-through: Anime Layer Decomposition from a Single Image",
       "repository": "https://github.com/jtydhr88/comfyui-see-through",
-      "github_stars": 1003,
+      "github_stars": 1016,
       "versions": {
         "0.5.0": {
           "version": "0.5.0",
@@ -878767,7 +878872,7 @@
       "display_name": "Prompt Gallery",
       "description": "A ComfyUI custom node plugin for prompt gallery management, prompt selection, and image saving with categorization and cover image support.",
       "repository": "https://github.com/lotus0614/comfyui-prompt-gallery",
-      "github_stars": 34,
+      "github_stars": 35,
       "versions": {
         "1.2.9": {
           "version": "1.2.9",
@@ -881206,6 +881311,21 @@
       "repository": "https://github.com/axior/comfyui-dogma-nodes",
       "github_stars": 1,
       "versions": {
+        "1.0.79": {
+          "version": "1.0.79",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/axior/comfyui-dogma-nodes/1.0.79/node.zip"
+        },
+        "1.0.78": {
+          "version": "1.0.78",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/axior/comfyui-dogma-nodes/1.0.78/node.zip"
+        },
+        "1.0.77": {
+          "version": "1.0.77",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/axior/comfyui-dogma-nodes/1.0.77/node.zip"
+        },
         "1.0.76": {
           "version": "1.0.76",
           "deprecated": false,
@@ -882888,6 +883008,16 @@
       "repository": "https://github.com/haroonaslam/workflowx-configurator",
       "github_stars": 11,
       "versions": {
+        "2.1.24": {
+          "version": "2.1.24",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/haxzero/workflowx-configurator/2.1.24/node.zip"
+        },
+        "2.1.23": {
+          "version": "2.1.23",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/haxzero/workflowx-configurator/2.1.23/node.zip"
+        },
         "2.1.22": {
           "version": "2.1.22",
           "deprecated": false,
@@ -888463,7 +888593,7 @@
       "display_name": "Modal Bridge \u2014 \u4e91\u7aef GPU \u8dd1\u56fe / Cloud GPU",
       "description": "\u4e00\u952e\u628a\u5f53\u524d ComfyUI \u5de5\u4f5c\u6d41\u63a8\u5230 Modal Serverless GPU(H100)\u8dd1,\u81ea\u52a8\u540c\u6b65\u672c\u5730\u6a21\u578b/\u81ea\u5b9a\u4e49\u8282\u70b9,\u51fa\u56fe\u56de\u586b\u753b\u677f,\u96f6\u7ec8\u7aef\u3002 | One-click run the current ComfyUI workflow on Modal Serverless GPU (H100); auto-sync local models/custom-nodes, results back to the canvas, no terminal.",
       "repository": "https://github.com/lynclee/comfyui_modal_bridge",
-      "github_stars": 12,
+      "github_stars": 13,
       "versions": {
         "0.8.60": {
           "version": "0.8.60",
@@ -891921,6 +892051,21 @@
       "repository": "https://github.com/wiltodelta/comfyui-remove-ai-watermarks",
       "github_stars": 39,
       "versions": {
+        "0.1.139": {
+          "version": "0.1.139",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/wiltodelta/remove-ai-watermarks/0.1.139/node.zip"
+        },
+        "0.1.138": {
+          "version": "0.1.138",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/wiltodelta/remove-ai-watermarks/0.1.138/node.zip"
+        },
+        "0.1.137": {
+          "version": "0.1.137",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/wiltodelta/remove-ai-watermarks/0.1.137/node.zip"
+        },
         "0.1.136": {
           "version": "0.1.136",
           "deprecated": false,
@@ -892656,8 +892801,18 @@
       "display_name": "ComfyTV",
       "description": "LibTV-style Canvas pipeline for ComfyUI",
       "repository": "https://github.com/jtydhr88/comfytv",
-      "github_stars": 1224,
+      "github_stars": 1227,
       "versions": {
+        "1.20.1": {
+          "version": "1.20.1",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/jtydhr88/ComfyTV/1.20.1/node.zip"
+        },
+        "1.20.0": {
+          "version": "1.20.0",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/jtydhr88/ComfyTV/1.20.0/node.zip"
+        },
         "1.19.0": {
           "version": "1.19.0",
           "deprecated": false,
@@ -892859,7 +893014,7 @@
       "display_name": "Image Oasis",
       "description": "Oasis Suite for ComfyUI: Image Oasis (all-in-one image gen), Video Oasis Viewer (preview/encode/scene bar/clip/movie), LTX Oasis (all-in-one LTX 2.3 / 2.5 video), Audio Oasis (waveform chop / segments), and Oasis Metadata (read prompt + settings from saved files). Stable node ids ImageOasis, VideoOasisPreview, LTX23Oasis, AudioOasis, OasisMetadata.",
       "repository": "https://github.com/nikodemon80/comfyui-image-oasis",
-      "github_stars": 42,
+      "github_stars": 43,
       "versions": {
         "1.9.1": {
           "version": "1.9.1",
@@ -894851,7 +895006,7 @@
       "display_name": "LM Studio Prompt Enhancer",
       "description": "A ComfyUI custom node that enhances image and video generation prompts using LM Studio's local OpenAI-compatible API.",
       "repository": "https://github.com/allencraigbarnard/comfyui-lmstudio-prompt-enhancer",
-      "github_stars": 11,
+      "github_stars": 12,
       "versions": {
         "2.0.3": {
           "version": "2.0.3",
@@ -895032,7 +895187,7 @@
       "display_name": "XB_ToolBox",
       "description": "XB_ToolBox: An easy-to-use ComfyUI custom node suite that streamlines workflow generation. Featuring exclusive data-flow logic and pioneering experimental kernel optimizations dedicated to the native AMD GPU ecosystem.",
       "repository": "https://github.com/wjluoxiao/xb_toolbox",
-      "github_stars": 516,
+      "github_stars": 524,
       "versions": {
         "0.11.27": {
           "version": "0.11.27",
@@ -895734,8 +895889,18 @@
       "display_name": "Identity Forge",
       "description": "Create believable, coherent people, cosplayers and creatures from dropdowns - no prompt engineering required. A constraint engine keeps every trait sensible and a seed makes any result reproducible. Cosplay characters carry a hand-written, canon-checked costume description - garments, colours, masks, markings, signature props - that renders on any checkpoint, and are searchable from an in-node picker with trait facets, gender and franchise filters, and thumbnail previews that also show offline. Sheet nodes build one-queue reference sets of the same resolved character: Turnaround (camera views), Expression Sheet, Outfit Sheet, Scene Sheet (several places) and Age Progression. Public galleries showcase every entry with a sample render and its exact workflow. Optional preset layers add themed archetypes, creature/monster/alien hybridization, per-element style modifiers, and a save/load character vault.",
       "repository": "https://github.com/enragedantelope/comfyui-identity-forge",
-      "github_stars": 32,
+      "github_stars": 33,
       "versions": {
+        "2.19.0": {
+          "version": "2.19.0",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/enragedantelope/comfyui-identity-forge/2.19.0/node.zip"
+        },
+        "2.18.0": {
+          "version": "2.18.0",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/enragedantelope/comfyui-identity-forge/2.18.0/node.zip"
+        },
         "2.17.0": {
           "version": "2.17.0",
           "deprecated": false,
@@ -896501,6 +896666,16 @@
       "repository": "https://github.com/artokun/comfyui-mcp-panel",
       "github_stars": 155,
       "versions": {
+        "1.3.3": {
+          "version": "1.3.3",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/artokun/comfyui-agent-panel/1.3.3/node.zip"
+        },
+        "1.3.2": {
+          "version": "1.3.2",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/artokun/comfyui-agent-panel/1.3.2/node.zip"
+        },
         "1.3.1": {
           "version": "1.3.1",
           "deprecated": false,
@@ -898991,8 +899166,13 @@
       "display_name": "ComfyUI EasyUse Anima",
       "description": "Prompt editing, ANIMA prompt correction, NAIA prompt integration, LoRA presets, wildcards, model-specific AiO generation for Anima, MOSS and Krea2, and ANIMA/Spectrum workflow helpers for ComfyUI.",
       "repository": "https://github.com/n0va39/comfyui-easyuseanima",
-      "github_stars": 43,
+      "github_stars": 45,
       "versions": {
+        "1.10.0": {
+          "version": "1.10.0",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/n0va39/comfyui-easyuse-anima/1.10.0/node.zip"
+        },
         "1.9.5": {
           "version": "1.9.5",
           "deprecated": false,
@@ -901023,6 +901203,16 @@
       "repository": "https://github.com/orex2121/comfyui-orex",
       "github_stars": 79,
       "versions": {
+        "1.6.24": {
+          "version": "1.6.24",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/orex/comfyui-orex/1.6.24/node.zip"
+        },
+        "1.6.23": {
+          "version": "1.6.23",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/orex/comfyui-orex/1.6.23/node.zip"
+        },
         "1.6.22": {
           "version": "1.6.22",
           "deprecated": false,
@@ -902435,7 +902625,7 @@
       "display_name": "Load Random Image",
       "description": "depricated. new node pack: https://registry.comfy.org/publishers/bartenevve/nodes/comfyui-bart-nodes",
       "repository": "https://github.com/bartenevve/comfyui-random-imageload-node",
-      "github_stars": 1,
+      "github_stars": 2,
       "versions": {
         "0.3.0": {
           "version": "0.3.0",
@@ -902717,7 +902907,7 @@
       "display_name": "Two-Stage Sampler and Krea 2 Resolution Picker",
       "description": "Sigma-locked two-stage sampler and dual resolution selector for Krea 2 (and possibly other) workflows in ComfyUI.",
       "repository": "https://github.com/auryg/krea-2-two-stage-sampler",
-      "github_stars": 97,
+      "github_stars": 99,
       "versions": {
         "0.5.0": {
           "version": "0.5.0",
@@ -905086,7 +905276,7 @@
       "display_name": "ComfyUI-TJ_NODE_STUDIO_ONE",
       "description": "TJ Node ONE Studio \u2014 all-in-one generation nodes for Flux2 Klein, Z-Image, Krea2, Qwen, SDXL, Anima, MiniMax H3 video, and MusicMaker (Ace-Step 1.5 / MiniMax Music 3) with unified config/preset management and an optional OpenRouter LLM backend.",
       "repository": "https://github.com/designloves2/comfyui-tj_node_studio_one",
-      "github_stars": 53,
+      "github_stars": 54,
       "versions": {
         "1.101.3": {
           "version": "1.101.3",
@@ -907333,8 +907523,13 @@
       "display_name": "ComfyUI-xiaozhuguang - \u5c0f\u73e0\u5149\u63d2\u4ef6",
       "description": "\u5c0f\u73e0\u5149 - ComfyUI\u8282\u70b9\u7f8e\u5316\u589e\u5f3a\u63d2\u4ef6\uff0c\u63d0\u4f9b\u8282\u70b9\u6536\u85cf\u3001\u5de5\u4f5c\u6d41\u7ba1\u7406\u3001\u4e3b\u9898\u7f8e\u5316\u3001\u7530\u5b57\u683c\u5bf9\u9f50\u3001\u89c6\u89c9\u7f16\u7ec4\u7b49\u529f\u80fd",
       "repository": "https://github.com/xiaozhuguang/comfyui-xiaozhuguang",
-      "github_stars": 141,
+      "github_stars": 142,
       "versions": {
+        "33.0.11": {
+          "version": "33.0.11",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/xiaozhuguang/ComfyUI-xiaozhuguang/33.0.11/node.zip"
+        },
         "33.0.10": {
           "version": "33.0.10",
           "deprecated": false,
@@ -908536,7 +908731,7 @@
       "display_name": "NKD Basic Tools",
       "description": "Advanced tools for basic ComfyUI work: inpaint crop & stitch, upright face crop & stitch with automatic masks, a live face rig for portrait expressions, hand-drawn vector masks, a paint canvas for scribbles and ControlNet guides, path and field blur, mask painting and cleanup, colour grading, gradients, noise and grain, each with a live preview in the node.",
       "repository": "https://github.com/nekodificador/comfyui-nkd-basic-tools",
-      "github_stars": 203,
+      "github_stars": 204,
       "versions": {
         "1.32.0": {
           "version": "1.32.0",
@@ -910341,6 +910536,11 @@
       "repository": "https://github.com/demonalone/demonalone-js_addon-comfyui",
       "github_stars": 3,
       "versions": {
+        "4.6.5": {
+          "version": "4.6.5",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/demonalone/demonalone-js_addon-comfyui/4.6.5/node.zip"
+        },
         "4.6.2": {
           "version": "4.6.2",
           "deprecated": false,
@@ -911304,7 +911504,7 @@
       "display_name": "NKD VFX Tools",
       "description": "VFX control for AI pipelines: art-direct generation with light, camera, depth, 3D placement and perspective. Relight, lens blur, lens distortion, 3D/splat preview, fSpy camera solve, perspective unwarp",
       "repository": "https://github.com/nekodificador/comfyui-nkd-vfx-tools",
-      "github_stars": 208,
+      "github_stars": 209,
       "versions": {
         "1.19.0": {
           "version": "1.19.0",
@@ -912566,6 +912766,11 @@
       "repository": "https://github.com/muyexiuluo/comfyui-muye-nodes",
       "github_stars": 103,
       "versions": {
+        "1.0.19": {
+          "version": "1.0.19",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/muyexiuluo/comfyui-muye-nodes/1.0.19/node.zip"
+        },
         "1.0.18": {
           "version": "1.0.18",
           "deprecated": false,
@@ -912642,6 +912847,16 @@
       "repository": "https://github.com/ussoewwin/comfyui-hswq-loader-and-tools",
       "github_stars": 22,
       "versions": {
+        "3.8.6": {
+          "version": "3.8.6",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/ussoewwin/comfyui-hswq-loader-and-tools/3.8.6/node.zip"
+        },
+        "3.8.5": {
+          "version": "3.8.5",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/ussoewwin/comfyui-hswq-loader-and-tools/3.8.5/node.zip"
+        },
         "3.8.2": {
           "version": "3.8.2",
           "deprecated": false,
@@ -917467,7 +917682,7 @@
       "display_name": "ComfyUI-Spectrum-MiniMax-H3",
       "description": "A ComfyUI custom node implementing Spectrum spectral feature forecasting for native MiniMax H3 audio-video generation.",
       "repository": "https://github.com/xmarre/comfyui-spectrum-minimax-h3",
-      "github_stars": 733,
+      "github_stars": 734,
       "versions": {
         "0.2.30": {
           "version": "0.2.30",
@@ -918540,7 +918755,7 @@
       "display_name": "ComfyUI-MiniMax-H3-Promptor",
       "description": "ComfyUI-Minimax-H3-Promptor custom node for ComfyUI provides automation suite for generating MiniMax H3 prompts.",
       "repository": "https://github.com/1038lab/comfyui-minimax-h3-promptor",
-      "github_stars": 282,
+      "github_stars": 285,
       "versions": {
         "1.5.1": {
           "version": "1.5.1",
@@ -919172,7 +919387,7 @@
       "display_name": "ComfyUI-MiniMax-H3-Turbo",
       "description": "4-step turbo sampler + LoRA loader for MiniMax-H3 joint video + audio generation.",
       "repository": "https://github.com/larryvrh/comfyui-minimax-h3-turbo",
-      "github_stars": 644,
+      "github_stars": 650,
       "versions": {
         "1.2.3": {
           "version": "1.2.3",
@@ -919218,7 +919433,7 @@
       "display_name": "ComfyUI-OCIO",
       "description": "Nuke-style OpenColorIO color nodes for ComfyUI. Read a still/sequence/video, grade in ACES, decode a generative model's latent without the 0..1 clamp, write EXR/TIFF/PNG/JPEG or ProRes/DNxHR/h264/hevc - fully color-managed, on ComfyUI's native VIDEO wire, and encode ACEScct for LTX-2.5's native HDR path. Thirteen nodes: Read, Write, Player, ColorSpace, LogConvert, Exposure, Display, CDLTransform, FileTransform, LookTransform, Clip Repair, VAE Decode, VAE Encode.",
       "repository": "https://github.com/slavasexton/comfyui-ocio",
-      "github_stars": 119,
+      "github_stars": 120,
       "versions": {
         "1.3.3": {
           "version": "1.3.3",
@@ -919431,7 +919646,7 @@
       "display_name": "Tiny Model Manager",
       "description": "Browse, download, and manage AI models, LoRAs, and workflows from CivitAI and HuggingFace, with custom nodes that carry their documented trigger words.",
       "repository": "https://github.com/zellione/comfyui-tiny-model-manager",
-      "github_stars": 2,
+      "github_stars": 3,
       "versions": {
         "0.2.3": {
           "version": "0.2.3",
@@ -920047,10 +920262,15 @@
     },
     "ddrk-omega-sampler": {
       "display_name": "DDRK Omega Sampler",
-      "description": "One-click universal sampler for ComfyUI: Flow Matching + EDM, the HC3 integrator (third order at one model call per step, self-damping at high CFG), automatic per-model settings",
+      "description": "ComfyUI sampling nodes for Flow Matching and EDM. Auto picks steps, CFG and a schedule. Tune HC3, inpainting and two-pass generation or build a custom sampler.",
       "repository": "https://github.com/hvostovsky/ddrk-omega-sampler",
       "github_stars": 3,
       "versions": {
+        "1.12.0": {
+          "version": "1.12.0",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/hvostovsky/ddrk-omega-sampler/1.12.0/node.zip"
+        },
         "1.11.1": {
           "version": "1.11.1",
           "deprecated": false,
@@ -921589,8 +921809,13 @@
       "display_name": "H3 Motion Context",
       "description": "Clip chaining for MiniMax H3 in ComfyUI: picture and sound continue across every join, with no VAE round trip. Includes a tiled upscale pass for finished chains that keeps the joins closed and decodes straight to disk.",
       "repository": "https://github.com/nikodemon80/comfyui-h3-motion-context",
-      "github_stars": 1617,
+      "github_stars": 1633,
       "versions": {
+        "1.2.0": {
+          "version": "1.2.0",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/nikodemon80/comfyui-h3-motion-context/1.2.0/node.zip"
+        },
         "1.1.2": {
           "version": "1.1.2",
           "deprecated": false,
@@ -923093,7 +923318,7 @@
       "display_name": "MiniMax H3 Context IR - leoleexh",
       "description": "Multimodal Context IR prompt builder for MiniMax H3 video generation in ComfyUI",
       "repository": "https://github.com/leoleelxh/comfyui-m3-ircontext",
-      "github_stars": 8,
+      "github_stars": 9,
       "versions": {
         "0.3.0": {
           "version": "0.3.0",
@@ -923164,7 +923389,7 @@
       "display_name": "Anima-2.9B LoRA patch",
       "description": "Apply 28-block Anima LoRAs to Anima-2.9B (40 blocks) with the correct block-index mapping, at load time and without converting files.",
       "repository": "https://github.com/sparklingcoffee777/comfyui-anima-2.9b-lorapatch",
-      "github_stars": 57,
+      "github_stars": 59,
       "versions": {
         "1.0.0": {
           "version": "1.0.0",
@@ -925584,7 +925809,7 @@
       "display_name": "MiniMax H3 Motion Director",
       "description": "Multi-segment MiniMax H3 video director for ComfyUI with continuity, selective reruns, asset management, post-processing, and live preview.",
       "repository": "https://github.com/j955229/comfyui-minimax-h3-motion-director",
-      "github_stars": 157,
+      "github_stars": 159,
       "versions": {
         "1.2.0": {
           "version": "1.2.0",
@@ -926437,6 +926662,11 @@
       "repository": "https://github.com/chriscollins500/ccollins-civiscribe",
       "github_stars": 4,
       "versions": {
+        "2.0.17": {
+          "version": "2.0.17",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/chrisecollins500/ccollins-civiscribe/2.0.17/node.zip"
+        },
         "2.0.16": {
           "version": "2.0.16",
           "deprecated": false,
@@ -927259,7 +927489,7 @@
       "display_name": "ComfyUI-FeiHou-Easy-H3",
       "description": "MiniMax H3 generation for ComfyUI with an embedded 9-image, 3-video, and 3-audio reference gallery.",
       "repository": "https://github.com/fx-feihou/comfyui-feihou-easy-h3",
-      "github_stars": 114,
+      "github_stars": 118,
       "versions": {
         "2.5.0": {
           "version": "2.5.0",
@@ -928216,7 +928446,7 @@
       "display_name": "H3 Context Noise",
       "description": "Manual tapered context noising for MiniMax H3 Motion Context (character-swap continuation)",
       "repository": "https://github.com/beijinren/comfyui-h3-context-noise",
-      "github_stars": 30,
+      "github_stars": 31,
       "versions": {
         "0.1.0": {
           "version": "0.1.0",
@@ -930530,6 +930760,11 @@
       "repository": "https://github.com/art-xmaster/comfyui-agsoft",
       "github_stars": 45,
       "versions": {
+        "2.7.7": {
+          "version": "2.7.7",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/agsoft/comfyui-AGSoft/2.7.7/node.zip"
+        },
         "2.7.6": {
           "version": "2.7.6",
           "deprecated": false,
@@ -931828,7 +932063,7 @@
       "display_name": "ComfyUI-MAINodes",
       "description": "MatlowAI's MiniMax-H3 nodes: Dials (training-free steering sliders, rack, time curves), Contact-Sheet diffusion, and Motion Lab (test-time de-roping of fast motion via oracle-guided v2v time-smear)",
       "repository": "https://github.com/matlowai/comfyui-mainodes",
-      "github_stars": 276,
+      "github_stars": 279,
       "versions": {
         "1.2.17": {
           "version": "1.2.17",
@@ -934817,8 +935052,13 @@
       "display_name": "CGlide",
       "description": "H3 Studio and friends \u2014 MiniMax H3 prompt building, animated sampling preview, video encoding, clip joining and DLSS 5 preview",
       "repository": "https://github.com/cglide/comfyui-cglide",
-      "github_stars": 198,
+      "github_stars": 201,
       "versions": {
+        "1.5.9": {
+          "version": "1.5.9",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/cglide/cglide/1.5.9/node.zip"
+        },
         "1.5.7": {
           "version": "1.5.7",
           "deprecated": false,
@@ -935593,6 +935833,16 @@
       "repository": "https://github.com/ketle-man/comfyui-chat-te",
       "github_stars": 1,
       "versions": {
+        "0.11.1": {
+          "version": "0.11.1",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/statsu/comfyui-chat-te/0.11.1/node.zip"
+        },
+        "0.11.0": {
+          "version": "0.11.0",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/statsu/comfyui-chat-te/0.11.0/node.zip"
+        },
         "0.10.0": {
           "version": "0.10.0",
           "deprecated": false,
@@ -938359,7 +938609,7 @@
       "display_name": "VOSR 2.0",
       "description": "ComfyUI node for VOSR 2.0 (one-step 1.4B) image super-resolution.",
       "repository": "https://github.com/ylchen333/comfyui-vosr2",
-      "github_stars": 350,
+      "github_stars": 353,
       "versions": {
         "0.4.2": {
           "version": "0.4.2",
@@ -940128,7 +940378,7 @@
       "display_name": "MiniMax H3 Director",
       "description": "Multi-segment MiniMax H3 Director \u2014 official MiniMaxH3ImageToVideo / ReferenceToVideo pipeline.",
       "repository": "https://github.com/aimixer/comfyui_minimaxh3_director",
-      "github_stars": 3152,
+      "github_stars": 3194,
       "versions": {
         "1.0.0": {
           "version": "1.0.0",
@@ -943557,6 +943807,21 @@
       "repository": "https://github.com/comfierui/comfierui-companion",
       "github_stars": 1,
       "versions": {
+        "1.0.32": {
+          "version": "1.0.32",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/comfierui/comfierui-companion/1.0.32/node.zip"
+        },
+        "1.0.29": {
+          "version": "1.0.29",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/comfierui/comfierui-companion/1.0.29/node.zip"
+        },
+        "1.0.28": {
+          "version": "1.0.28",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/comfierui/comfierui-companion/1.0.28/node.zip"
+        },
         "1.0.26": {
           "version": "1.0.26",
           "deprecated": false,
@@ -943822,8 +944087,13 @@
       "display_name": "Open Manager",
       "description": "A manager for the whole ComfyUI workspace: custom nodes, themes, models, downloads, a resource monitor and a desktop.",
       "repository": "https://github.com/wasasquatch/open-manager-comfyui",
-      "github_stars": 31,
+      "github_stars": 32,
       "versions": {
+        "0.11.11": {
+          "version": "0.11.11",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/was/comfyui-open-manager/0.11.11/node.zip"
+        },
         "0.11.9": {
           "version": "0.11.9",
           "deprecated": false,
@@ -945262,7 +945532,7 @@
       "display_name": "TK Toolkit",
       "description": "TK Toolkit (formerly Anima Toolkit) \u2014 all-in-one Anima/SD toolkit for ComfyUI: LoRA management (batch apply + Civitai metadata/downloads), Danbooru search & waterfall gallery, bilingual prompt cards with Chinese tag autocomplete, an output gallery over ComfyUI/output, and batch workflow utilities.",
       "repository": "https://github.com/ararararararaki/comfyui-anima-toolkit",
-      "github_stars": 45,
+      "github_stars": 46,
       "versions": {
         "2.30.0": {
           "version": "2.30.0",
@@ -947970,7 +948240,7 @@
       "display_name": "ComfyUI-H3-MultiStream",
       "description": "Multi-GPU acceleration and caching for MiniMax H3 video generation in ComfyUI: Ulysses sequence and head parallelism across 1-8 GPUs, sparse attention inside the split, a pipelined exchange, and text-encoder/VAE caches.",
       "repository": "https://github.com/martonsagi/comfy-h3-multistream",
-      "github_stars": 25,
+      "github_stars": 26,
       "versions": {
         "1.0.0": {
           "version": "1.0.0",
@@ -950391,7 +950661,7 @@
       "display_name": "Qwen Image 2.1 BlockCache T8",
       "description": "Experimental native Qwen-Image-2.1 block cache, spectral forecasting, and attention adapters.",
       "repository": "https://github.com/t8mars/comfyui-qwen-image-2.1-blockcache-t8",
-      "github_stars": 61,
+      "github_stars": 62,
       "versions": {
         "0.1.7": {
           "version": "0.1.7",
@@ -950742,7 +951012,7 @@
       "display_name": "GENKAI Nodes",
       "description": "PromptSync video tools, MiniMax H3 media references, prompt utilities, and video comparison nodes for ComfyUI.",
       "repository": "https://github.com/genkaix/genkai-comfyui-nodes",
-      "github_stars": 10,
+      "github_stars": 11,
       "versions": {
         "1.0.0": {
           "version": "1.0.0",
@@ -951200,7 +951470,7 @@
       "display_name": "Plenio Music Production System",
       "description": "Type an idea. Get a finished song. On your own PC. Song writing with local LLMs, YuE2, MiniMax Music 3 and ACE Music v1 Flash, an editable Song Sheet and score, covers, stems, mastering and release export, a Song API with MCP, and the Plenio Player with party mode - free and local.",
       "repository": "https://github.com/jplenio/plenio-music-production-system",
-      "github_stars": 184,
+      "github_stars": 196,
       "versions": {
         "2.5.2": {
           "version": "2.5.2",
@@ -953643,6 +953913,11 @@
       "repository": "https://github.com/bloodwolfb/comfyui-hotswitches",
       "github_stars": 1,
       "versions": {
+        "0.3.3": {
+          "version": "0.3.3",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/bloodwolfb/comfyui-hotswitches/0.3.3/node.zip"
+        },
         "0.3.2": {
           "version": "0.3.2",
           "deprecated": false,
@@ -955716,7 +955991,7 @@
       "display_name": "Tagger Plus (WD14 / PixAI)",
       "description": "Fixed WD14 / PixAI tagger nodes for ComfyUI: cached ONNX sessions, visible device reporting, dropdown model selection",
       "repository": "https://github.com/zove-try/comfyui-taggerplus",
-      "github_stars": 23,
+      "github_stars": 25,
       "versions": {
         "0.1.10": {
           "version": "0.1.10",
@@ -955749,7 +956024,7 @@
       "display_name": "Strata-T8",
       "description": "Strata text, structured prompts, vision and video analysis with managed local inference and GPU handoff.",
       "repository": "https://github.com/t8mars/comfyui-strata-t8",
-      "github_stars": 29,
+      "github_stars": 30,
       "versions": {
         "1.1.0": {
           "version": "1.1.0",
@@ -955842,6 +956117,11 @@
       "repository": "https://github.com/avaray/honda-nodes",
       "github_stars": 0,
       "versions": {
+        "2.0.0": {
+          "version": "2.0.0",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/avaray/honda-nodes/2.0.0/node.zip"
+        },
         "1.3.1": {
           "version": "1.3.1",
           "deprecated": false,
@@ -956973,8 +957253,13 @@
       "display_name": "Arch Forge",
       "description": "Architectural viz low VRAM creative upscaler with perspective correction, for MOSS and SDXL, NPU optimized",
       "repository": "https://github.com/jilt/archforge",
-      "github_stars": 10,
+      "github_stars": 12,
       "versions": {
+        "1.1.3": {
+          "version": "1.1.3",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/jilt/ArchForge/1.1.3/node.zip"
+        },
         "1.1.2": {
           "version": "1.1.2",
           "deprecated": false,
@@ -957752,7 +958037,7 @@
       "display_name": "ComfyUI-UniMate",
       "description": "ComfyUI Wrapper for UniMate",
       "repository": "https://github.com/visualbruno/comfyui-unimate",
-      "github_stars": 6,
+      "github_stars": 7,
       "versions": {
         "1.0.1": {
           "version": "1.0.1",
@@ -959218,6 +959503,11 @@
       "repository": "https://github.com/live1617/comfyui-qg-tools",
       "github_stars": 6,
       "versions": {
+        "0.11.4": {
+          "version": "0.11.4",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/live1617/comfyui-qg-tools/0.11.4/node.zip"
+        },
         "0.11.3": {
           "version": "0.11.3",
           "deprecated": false,
@@ -959932,7 +960222,7 @@
       "display_name": "BlueBox\u84dd\u8272\u591a\u8111\u76d2",
       "description": "ComfyUI \u56fe\u50cf\u751f\u6210\u94fe\u8def\u4e2d\u7684\u53ef\u89c6\u5316\u7f16\u8f91\u4e0e\u6865\u63a5\u7cfb\u7edf\uff0c\u652f\u6301\u906e\u7f69\u7ed8\u5236\u3001\u6d82\u9e26\u3001\u88c1\u5207\u3001\u6269\u56fe\u4e0e\u8c03\u8272\u3001\u4f18\u5316\u9884\u89c8\u3001\u5927\u56fe\u9884\u89c8\u3001\u5168\u65b0\u7684\u56fe\u50cf\u5bf9\u6bd4\u3001\u56fe\u50cf\u65cb\u8f6c\u3002",
       "repository": "https://github.com/zhoutingxi/comfyui-bluebox",
-      "github_stars": 70,
+      "github_stars": 71,
       "versions": {
         "1.6.3": {
           "version": "1.6.3",
@@ -960298,7 +960588,7 @@
       "display_name": "Manga Screen",
       "description": "Manga / black & white comic filter: turn an illustration into a clean B&W manga or comic page with crisp lines, flat tone areas, real screentone (halftone), white lines inside solid black, and panel framing.",
       "repository": "https://github.com/ashukae/comfyui-mangascreen",
-      "github_stars": 220,
+      "github_stars": 222,
       "versions": {
         "0.2.2": {
           "version": "0.2.2",
@@ -962320,7 +962610,7 @@
       "display_name": "AICG3D \u77ed\u5267\u5de5\u4f5c\u53f0 - MiniMax H3 \u65e0\u9650\u89c6\u9891",
       "description": "AICG3D \u77ed\u5267\u5de5\u4f5c\u53f0\uff1a\u9762\u5411 MiniMax H3 \u7684\u65e0\u9650\u65f6\u957f\u89c6\u9891\u3001\u667a\u80fd\u5206\u6bb5\u3001\u72ec\u7acb\u7d20\u6750\u5e93\u4e0e\u65e0\u7f1d\u5408\u6210 ComfyUI \u5de5\u4f5c\u6d41\u3002",
       "repository": "https://github.com/jgrfw/comfyui-aicg3d",
-      "github_stars": 859,
+      "github_stars": 882,
       "versions": {
         "1.1.39": {
           "version": "1.1.39",
@@ -963095,7 +963385,7 @@
       "display_name": "MOSS-Image Ostris Edit",
       "description": "MOSS-Image edit (reference image) nodes for LoRAs trained with ai-toolkit. Encodes prompts + reference images through the MOSS-Image Qwen3.5 text encoder and patches the model to consume reference latents, with KV-cache conditioning on by default.",
       "repository": "https://github.com/ostris/comfyui-moss-image-ostris-edit",
-      "github_stars": 87,
+      "github_stars": 88,
       "versions": {
         "1.0.0": {
           "version": "1.0.0",
@@ -964586,7 +964876,7 @@
       "display_name": "4A Bounding Boxes",
       "description": "Create Bounding Boxes editor (same behaviour as ComfyUI's built-in node) that works in the classic LiteGraph renderer.",
       "repository": "https://github.com/tsukino4a/comfyui-4a-boundingboxes",
-      "github_stars": 4,
+      "github_stars": 5,
       "versions": {
         "1.0.0": {
           "version": "1.0.0",
@@ -965501,6 +965791,11 @@
       "repository": "https://github.com/bgstratt/seriesmith",
       "github_stars": 9,
       "versions": {
+        "0.1.28": {
+          "version": "0.1.28",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/bgstratt/seriesmith/0.1.28/node.zip"
+        },
         "0.1.27": {
           "version": "0.1.27",
           "deprecated": false,
@@ -965914,8 +966209,18 @@
       "display_name": "ComfyArt",
       "description": "A free, open-source AI design canvas that runs fully on your own ComfyUI",
       "repository": "https://github.com/jtydhr88/comfyart",
-      "github_stars": 745,
+      "github_stars": 749,
       "versions": {
+        "1.10.1": {
+          "version": "1.10.1",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/jtydhr88/ComfyArt/1.10.1/node.zip"
+        },
+        "1.10.0": {
+          "version": "1.10.0",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/jtydhr88/ComfyArt/1.10.0/node.zip"
+        },
         "1.9.0": {
           "version": "1.9.0",
           "deprecated": false,
@@ -966442,6 +966747,11 @@
       "repository": "https://github.com/filmopen-ai/filmopen-plugins",
       "github_stars": 0,
       "versions": {
+        "1.0.6": {
+          "version": "1.0.6",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/filmopen/filmopen-models/1.0.6/node.zip"
+        },
         "1.0.5": {
           "version": "1.0.5",
           "deprecated": false,
@@ -966567,10 +966877,35 @@
     },
     "vevor-mask-union": {
       "display_name": "Vevor Mask Union",
-      "description": "ComfyUI nodes for Vevor listing images: mask union, OCR backends, OcrGuard, text render, generative translate, eval, A+ 4:3 fit, photo plates split on full-height gutters, procedure-page place/letter/guard",
+      "description": "ComfyUI nodes for Vevor listing images: mask union, OCR backends, OcrGuard, text render, generative translate, eval, A+ 4:3 fit, photo plates split on full-height gutters, procedure-page place/letter/guard, fit-page step nodes, content-center library-enrich (video probe/thumb + resourceEnrich report)",
       "repository": "https://github.com/rexqin/comfyui-vevor-mask-union",
       "github_stars": 0,
       "versions": {
+        "0.5.38": {
+          "version": "0.5.38",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/rexqin/vevor-mask-union/0.5.38/node.zip"
+        },
+        "0.5.37": {
+          "version": "0.5.37",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/rexqin/vevor-mask-union/0.5.37/node.zip"
+        },
+        "0.5.36": {
+          "version": "0.5.36",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/rexqin/vevor-mask-union/0.5.36/node.zip"
+        },
+        "0.5.35": {
+          "version": "0.5.35",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/rexqin/vevor-mask-union/0.5.35/node.zip"
+        },
+        "0.5.34": {
+          "version": "0.5.34",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/rexqin/vevor-mask-union/0.5.34/node.zip"
+        },
         "0.5.32": {
           "version": "0.5.32",
           "deprecated": false,
@@ -967464,6 +967799,11 @@
       "repository": "https://github.com/yusrmuttaqien/comfyui-vram_purge-plugin",
       "github_stars": 0,
       "versions": {
+        "2.1.5": {
+          "version": "2.1.5",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/yusrmuttaqien/vram-purge/2.1.5/node.zip"
+        },
         "2.1.4": {
           "version": "2.1.4",
           "deprecated": false,
@@ -967908,7 +968248,7 @@
       "display_name": "ComfyUI Mobile Pocket",
       "description": "ComfyUI mobile UI: use ComfyUI from your phone. Gallery, queue, generate, and the full node editor tuned for touch.",
       "repository": "https://github.com/klark61/comfyui-mobile-pocket",
-      "github_stars": 14,
+      "github_stars": 17,
       "versions": {
         "1.0.0": {
           "version": "1.0.0",
@@ -968264,6 +968604,11 @@
       "repository": "https://github.com/mr-quin/comfyui-graph-grid",
       "github_stars": 5,
       "versions": {
+        "0.1.3": {
+          "version": "0.1.3",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/mr-quin/comfyui-graph-grid/0.1.3/node.zip"
+        },
         "0.1.2": {
           "version": "0.1.2",
           "deprecated": false,
@@ -968360,6 +968705,16 @@
       "repository": "https://github.com/mo-akkakk/comfyui-minimaxh3-temporalwindow-spatialtiles",
       "github_stars": 58,
       "versions": {
+        "1.16.1": {
+          "version": "1.16.1",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/mo-akkakk/comfyui-minimax-h3-temporal-window-spatial-tiles/1.16.1/node.zip"
+        },
+        "1.16.0": {
+          "version": "1.16.0",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/mo-akkakk/comfyui-minimax-h3-temporal-window-spatial-tiles/1.16.0/node.zip"
+        },
         "1.15.2": {
           "version": "1.15.2",
           "deprecated": false,
@@ -968526,7 +968881,7 @@
       "display_name": "MOSS LowVRAM Optimized",
       "description": "MOSS multi-precision inference, VRAM budgets, weight-transfer scheduling and ComfyUI workflows. Uses KohakuMoss inference components.",
       "repository": "https://github.com/andy-linux/comfyui-moss-lowvram-optimized",
-      "github_stars": 0,
+      "github_stars": 1,
       "versions": {
         "0.1.7": {
           "version": "0.1.7",
@@ -969474,7 +969829,7 @@
       "display_name": "ComfyUI-Open-H3-Regenerate-2K",
       "description": "High-resolution 2K video regeneration and refinement nodes for MiniMax H3 in ComfyUI using Open-H3-Regenerate-2K LoRA, Sharp AdaLN curve branches, and audio-locked latent refinement.",
       "repository": "https://github.com/1038lab/comfyui-open-h3-regenerate-2k",
-      "github_stars": 16,
+      "github_stars": 17,
       "versions": {
         "1.0.0": {
           "version": "1.0.0",
@@ -969862,7 +970217,7 @@
       "display_name": "OpenKatana",
       "description": "Agent-driven video editing with Studio, ComfyUI Apps and CLI/MCP",
       "repository": "https://github.com/rk0neki/openkatana",
-      "github_stars": 110,
+      "github_stars": 111,
       "versions": {
         "0.1.3": {
           "version": "0.1.3",
@@ -970348,8 +970703,13 @@
       "display_name": "HaDeS Anima Suite",
       "description": "30 ComfyUI nodes for the Anima model family: loaders, block / multi-model (TIES, DARE, Model Stock, SLERP) / CLIP / LoRA mergers, LoRA extractor, resizer and block weight, a model saver (bf16, fp8, ConvRot INT8 / INT4, Diffusers), prompt helpers with a local artist / character catalog, NAG, single / dual / triple-pass samplers, corner-mark removal, an image saver with Civitai / A1111 metadata and a telemetry node.",
       "repository": "https://github.com/devildonia/hades-anima-suite",
-      "github_stars": 3,
+      "github_stars": 4,
       "versions": {
+        "0.6.0": {
+          "version": "0.6.0",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/hades/hades-anima-suite/0.6.0/node.zip"
+        },
         "0.5.0": {
           "version": "0.5.0",
           "deprecated": false,
@@ -970948,7 +971308,7 @@
       "display_name": "Spool - Video Timeline",
       "description": "A video timeline studio inside ComfyUI: cut clips, generate takes with your own workflows locally or on Comfy Cloud, and choose the take that fits each shot.",
       "repository": "https://github.com/doubletwisted/comfyui-spool",
-      "github_stars": 15,
+      "github_stars": 16,
       "versions": {
         "0.1.1": {
           "version": "0.1.1",
@@ -971110,7 +971470,7 @@
       "display_name": "H3MD Director (H3MD \u5bfc\u6f14\u53f0)",
       "description": "H3MD Director: long multi-shot MiniMax H3 video - visual Director, seamless long takes with Chained Context Windows (CCW, ComfyUI 0.44+), redraw just a few seconds, disk cache and resume, streamed save with optional RIFE interpolation.",
       "repository": "https://github.com/1113800942/comfy-h3md-director",
-      "github_stars": 83,
+      "github_stars": 85,
       "versions": {
         "0.7.4": {
           "version": "0.7.4",
@@ -971426,10 +971786,20 @@
     },
     "comfyui-rulznodes": {
       "display_name": "RulZnodes",
-      "description": "RulZ nodes for ComfyUI: HEIC/HEIF image loaders (single, batch, folder and 16-slot reference) with filename outputs, a Save Image that keeps those names and writes caption files, an Image Browser sidebar, a Dataset Check for blurry, small and duplicate images, Mask Intelligent Crop and Stitch, Resize Image Advanced, DeskinTexture skin cleanup, a SAM 3 click-to-mask Person Select, a Random Prompt Selector with wildcards, block-sparse SageAttention for Qwen Image 2.1, Disable Comfy Compiler, a combined model/CLIP/VAE loader, an OFT + LoRA + LoKr loader with a strength sweep, a labeled image grid, a KSampler that steps through samplers and schedulers, batched Generate Text, and image-to-text nodes for Claude, Grok, OpenRouter and RulZ LLM Suite.",
+      "description": "RulZ nodes for ComfyUI: HEIC/HEIF image loaders (single, batch, folder and 16-slot reference) with filename outputs, a Save Image that keeps those names and writes caption files, an Image Browser sidebar, a Dataset Check for blurry, small and duplicate images, Mask Intelligent Crop and Stitch, Resize Image Advanced, DeskinTexture skin cleanup, a SAM 3 click-to-mask Person Select, a Random Prompt Selector with wildcards, block-sparse SageAttention for Qwen Image 2.1, Disable Comfy Compiler, a combined model/CLIP/VAE loader, an OFT + LoRA + LoKr loader with a strength sweep, a Late LoRA Start for more variety between seeds, a labeled image grid, a KSampler that steps through samplers and schedulers, batched Generate Text, and image-to-text nodes for Claude, Grok, OpenRouter and RulZ LLM Suite.",
       "repository": "https://github.com/speedyrulz/comfyui-rulznodes",
       "github_stars": 1,
       "versions": {
+        "1.36.1": {
+          "version": "1.36.1",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/speedyrulz/comfyui-rulznodes/1.36.1/node.zip"
+        },
+        "1.36.0": {
+          "version": "1.36.0",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/speedyrulz/comfyui-rulznodes/1.36.0/node.zip"
+        },
         "1.35.2": {
           "version": "1.35.2",
           "deprecated": false,
@@ -972108,6 +972478,11 @@
       "repository": "https://github.com/victordmalves/comfyui-vicnodes",
       "github_stars": 2,
       "versions": {
+        "1.3.8": {
+          "version": "1.3.8",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/victordmalves/vicnodes/1.3.8/node.zip"
+        },
         "1.3.7": {
           "version": "1.3.7",
           "deprecated": false,
@@ -972739,7 +973114,7 @@
       "display_name": "ComfyUI-SplatKit-World",
       "description": "SplatKit World: one image or one sentence -> a 3D Gaussian-splat world you can walk through. A step-by-step app inside ComfyUI on top of ComfyUI-SplatKit: 360 pano, your own drone paths, WAN fly-throughs, SphereSfM, Spirula Studio training, browser viewer.",
       "repository": "https://github.com/mickmumpitz/comfyui-splatkit-world",
-      "github_stars": 74,
+      "github_stars": 75,
       "versions": {
         "0.1.2": {
           "version": "0.1.2",
@@ -973217,7 +973592,7 @@
       "display_name": "Kandinsky S2V",
       "description": "Kandinsky S2V 1.0 Lite and Pro distilled speech-to-video (talking avatar) models for ComfyUI",
       "repository": "https://github.com/kandinskylab/kandinsky-s2v",
-      "github_stars": 81,
+      "github_stars": 83,
       "versions": {
         "1.0.0": {
           "version": "1.0.0",
@@ -973658,7 +974033,7 @@
       "display_name": "Vitoom Nunchaku",
       "description": "Load tonera vitoom-nunchaku SVDQuant DiT checkpoints in ComfyUI.Support flux-3 klein, Qwen-Image-2.1...",
       "repository": "https://github.com/tonera/vitoom-nunchaku-comfy",
-      "github_stars": 2,
+      "github_stars": 3,
       "versions": {
         "0.1.2": {
           "version": "0.1.2",
@@ -973745,7 +974120,7 @@
       "display_name": "ComfyUI-HyperFlow-Flash",
       "description": "ComfyUI custom nodes and workflows for HyperFlow H3 Flash GGUF and INT8 convrot checkpoints.",
       "repository": "https://github.com/video-rebirth/comfyui-hyperflow-flash",
-      "github_stars": 151,
+      "github_stars": 152,
       "versions": {
         "1.1.1": {
           "version": "1.1.1",
@@ -974221,7 +974596,7 @@
       "display_name": "Infinite Canvas",
       "description": "\u628a ComfyUI \u7684\u751f\u6210\u6d41\u7a0b\u653e\u8fdb\u4e00\u5f20\u65e0\u9650\u753b\u5e03\uff1a\u8282\u70b9\u5373\u7d20\u6750\uff0c\u62d6\u7ebf\u5373\u6d3e\u53d1\uff0c\u652f\u6301\u771f\u5b9e\u8fdb\u5ea6\u3001\u8d44\u4ea7\u5e93\u4e0e\u63d0\u793a\u8bcd\u5e93",
       "repository": "https://github.com/yangshu2103/comfyui-infinite-canvas",
-      "github_stars": 81,
+      "github_stars": 83,
       "versions": {
         "1.5.7": {
           "version": "1.5.7",
@@ -974710,7 +975085,7 @@
       "display_name": "PCG \u2014 Procedural Geometry (Houdini-style SOPs & COPs)",
       "description": "Houdini-style procedural geometry (SOPs) and Copernicus-style image nodes (COPs) for ComfyUI: 500+ numpy nodes with Houdini-style parameter panels, a 3D viewport with handles, expressions, keyframes, For-Each loops and a geometry <-> AI texture round trip.",
       "repository": "https://github.com/fedrov/comfyui_pcg",
-      "github_stars": 0,
+      "github_stars": 1,
       "versions": {
         "0.2.0": {
           "version": "0.2.0",
@@ -974764,7 +975139,7 @@
       "display_name": "waldbeat \u2013 Mega LoRA Loader",
       "description": "Mega LoRA Loader (MLX + Torch): LoRA stack in bypass mode with search and a Civitai / LoRA Manager info dialog per row. Works with Nodes 2.0.",
       "repository": "https://github.com/waldbeat/comfyui-waldbeat",
-      "github_stars": 2,
+      "github_stars": 3,
       "versions": {
         "1.0.3": {
           "version": "1.0.3",
@@ -975093,6 +975468,11 @@
       "repository": "https://github.com/genortg/comfyui-samuraiforge",
       "github_stars": 2,
       "versions": {
+        "4.4.1": {
+          "version": "4.4.1",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/genortg/ComfyUI-PromptForge/4.4.1/node.zip"
+        },
         "4.4.0": {
           "version": "4.4.0",
           "deprecated": false,
@@ -976110,7 +976490,7 @@
       "display_name": "SelfLift Avatar for MiniMax H3",
       "description": "ComfyUI SelfLift Avatar nodes for MiniMax H3 audio-video masks, audio preservation, and high-resolution tiling",
       "repository": "https://github.com/slmonker/selflift-avatar",
-      "github_stars": 221,
+      "github_stars": 226,
       "versions": {
         "0.2.0": {
           "version": "0.2.0",
@@ -978837,7 +979217,7 @@
       "display_name": "Smart Guides",
       "description": "Smart guides for the ComfyUI canvas: nodes snap to straight wires and to other nodes' edges, and selections can be aligned and evenly spaced.",
       "repository": "https://github.com/nomadoor/comfyui-smart-guides",
-      "github_stars": 68,
+      "github_stars": 69,
       "versions": {
         "0.1.2": {
           "version": "0.1.2",
@@ -979369,10 +979749,25 @@
     },
     "comfyui-lyw-ma-loader": {
       "display_name": "lyw MA Loader",
-      "description": "Visual LoRA loader for ComfyUI: group & stack LoRAs, presets/favorites, import LoRA strings from images or workflows, Civitai previews & trigger words, optional Lora Manager sync.",
+      "description": "Visual LoRA loader for ComfyUI: group & stack LoRAs, presets/favorites, import LoRA strings, Civitai previews & trigger words, optional Lora Manager sync, and a built-in multi-site gallery for Danbooru / Gelbooru / Civitai / Pixiv.",
       "repository": "https://github.com/shengdaklp99/comfyui-lyw-ma-loader",
       "github_stars": 62,
       "versions": {
+        "1.0.38": {
+          "version": "1.0.38",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/shengdaklp99/comfyui-lyw-ma-loader/1.0.38/node.zip"
+        },
+        "1.0.37": {
+          "version": "1.0.37",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/shengdaklp99/comfyui-lyw-ma-loader/1.0.37/node.zip"
+        },
+        "1.0.36": {
+          "version": "1.0.36",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/shengdaklp99/comfyui-lyw-ma-loader/1.0.36/node.zip"
+        },
         "1.0.35": {
           "version": "1.0.35",
           "deprecated": false,
@@ -979676,6 +980071,11 @@
       "repository": "https://github.com/igorls/comfyui-h3-editor",
       "github_stars": 150,
       "versions": {
+        "0.21.0": {
+          "version": "0.21.0",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/igorls/h3-editor/0.21.0/node.zip"
+        },
         "0.20.0": {
           "version": "0.20.0",
           "deprecated": false,
@@ -980355,7 +980755,7 @@
       "display_name": "MiniMax H3 Image RefMods (BExplains)",
       "description": "Create reusable MiniMax H3 Image RefMod bundles from up to 15 image references using the H3 Image VAE. Requires ComfyUI-MiniMaxH3Mod for RefMod creation and loading.",
       "repository": "https://github.com/bexplains/comfyui-minimaxh3-image-refmods",
-      "github_stars": 3,
+      "github_stars": 4,
       "versions": {
         "1.0.1": {
           "version": "1.0.1",
@@ -980934,7 +981334,7 @@
       "display_name": "Qwen Image 2.1 Low VRAM",
       "description": "Low-VRAM and 16GB-RAM optimization node for ComfyUI native Qwen-Image-2.1 (chunked SwiGLU FFN, head-chunked Attention, prefix KV cache control, and memory cleanup).",
       "repository": "https://github.com/demon820308/comfyui-qwen-image-2.1-lowvram",
-      "github_stars": 1,
+      "github_stars": 2,
       "versions": {
         "0.1.0": {
           "version": "0.1.0",
@@ -981506,8 +981906,13 @@
       "display_name": "kludge",
       "description": "Makeshift helper nodes, mostly for Anima (2B / 2.9B): INT8 quantize on load, 2.9B LoRA remap, Spectrum, SPEED, block compile, guider model tracking, SnapRef, NegPip, OpenPose pose editor, OpenPose to 3D body and 3D pose editor for the Anima 3D pose LLLite.",
       "repository": "https://github.com/joykst96/comfyui-kludge",
-      "github_stars": 1,
+      "github_stars": 2,
       "versions": {
+        "0.3.1": {
+          "version": "0.3.1",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/joykst96/kludge/0.3.1/node.zip"
+        },
         "0.3.0": {
           "version": "0.3.0",
           "deprecated": false,
@@ -982860,6 +983265,11 @@
       "repository": "https://github.com/treehog2/comfyui-kukkiri",
       "github_stars": 80,
       "versions": {
+        "0.6.79": {
+          "version": "0.6.79",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/treehog/comfyui-kukkiri/0.6.79/node.zip"
+        },
         "0.6.78": {
           "version": "0.6.78",
           "deprecated": false,
@@ -984598,7 +985008,7 @@
       "display_name": "Kandinsky SR (video and image super-resolution)",
       "description": "Kandinsky 6.0 Video Super-Resolution 2.0 and Kandinsky ImageSR 2.0 by kandinskylab, natively in ComfyUI: upscale videos x2, x2.25 or x4 and images x2 or x4 on ComfyUI's memory management, with exact and fast kernels and bf16 or int8 ConvRot files.",
       "repository": "https://github.com/pedromarinhodev/comfyui-kandinskysr",
-      "github_stars": 104,
+      "github_stars": 108,
       "versions": {
         "1.0.0": {
           "version": "1.0.0",
@@ -984778,7 +985188,7 @@
       "display_name": "SHARP VR Video",
       "description": "SHARP Gaussian splat batch stereoscopic video conversion for ComfyUI",
       "repository": "https://github.com/jerg-git/comfyui-sharp-vr-video",
-      "github_stars": 34,
+      "github_stars": 36,
       "versions": {
         "0.4.4": {
           "version": "0.4.4",
@@ -985248,8 +985658,18 @@
       "display_name": "ComfyReel",
       "description": "ComfyReel: a professional-grade, open-source infinite canvas solution for creative work, built on ComfyUI",
       "repository": "https://github.com/jtydhr88/comfyreel",
-      "github_stars": 288,
+      "github_stars": 292,
       "versions": {
+        "1.12.1": {
+          "version": "1.12.1",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/jtydhr88/ComfyReel/1.12.1/node.zip"
+        },
+        "1.12.0": {
+          "version": "1.12.0",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/jtydhr88/ComfyReel/1.12.0/node.zip"
+        },
         "1.11.0": {
           "version": "1.11.0",
           "deprecated": false,
@@ -985529,10 +985949,15 @@
     },
     "comfyui-imagesequencer": {
       "display_name": "ComfyUI-ImageSequencer",
-      "description": "A modular image sequence toolkit for ComfyUI with five nodes to scan, schedule, preview, time, and save batch images.",
+      "description": "An all-purpose batch image generation toolkit for ComfyUI: text-to-image and image-to-image with prompt sequences, checkpoint resume, preview, timing, and saving.",
       "repository": "https://github.com/hermankwan/comfyui-imagesequencer",
       "github_stars": 2,
       "versions": {
+        "1.1.0": {
+          "version": "1.1.0",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/hermankwan/comfyui-imagesequencer/1.1.0/node.zip"
+        },
         "1.0.5": {
           "version": "1.0.5",
           "deprecated": false,
@@ -985566,6 +985991,11 @@
       "repository": "https://github.com/javawock7618/comfyui-jvxnodes",
       "github_stars": 5,
       "versions": {
+        "0.3.5": {
+          "version": "0.3.5",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/javawock7618/comfyui-jvxnodes/0.3.5/node.zip"
+        },
         "0.3.4": {
           "version": "0.3.4",
           "deprecated": false,
@@ -986101,7 +986531,7 @@
       "display_name": "Multi LoRA Regional Node",
       "description": "Apply several character LoRAs to MOSS-Image or Krea 2, each confined to its own bounding box.",
       "repository": "https://github.com/generation3dx/multi-lora-regional-node",
-      "github_stars": 4,
+      "github_stars": 5,
       "versions": {
         "1.1.0": {
           "version": "1.1.0",
@@ -987538,7 +987968,7 @@
       "display_name": "Voice Isolator",
       "description": "Separate speech and background audio in ComfyUI with Inworld Voice Isolator.",
       "repository": "https://github.com/saganaki22/comfyui-voice_isolator",
-      "github_stars": 2,
+      "github_stars": 3,
       "versions": {
         "1.0.0": {
           "version": "1.0.0",
@@ -987681,7 +988111,7 @@
       "display_name": "Kandinsky ImageSR Video",
       "description": "Hardware-adaptive full-neural Kandinsky ImageSR video upscaling and detailing for ComfyUI",
       "repository": "https://github.com/jerg-git/comfyui-kandinsky-imagesr-video",
-      "github_stars": 28,
+      "github_stars": 29,
       "versions": {
         "0.2.3": {
           "version": "0.2.3",
@@ -988032,6 +988462,11 @@
       "repository": "https://github.com/javawock7618/comfyui-h3-edit",
       "github_stars": 1,
       "versions": {
+        "0.2.13": {
+          "version": "0.2.13",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/javawock7618/comfyui-h3-edit/0.2.13/node.zip"
+        },
         "0.2.12": {
           "version": "0.2.12",
           "deprecated": false,
@@ -988150,6 +988585,11 @@
       "repository": "https://github.com/javawock7618/comfyui-h3-refiner",
       "github_stars": 6,
       "versions": {
+        "0.1.5": {
+          "version": "0.1.5",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/javawock7618/comfyui-h3-refiner/0.1.5/node.zip"
+        },
         "0.1.4": {
           "version": "0.1.4",
           "deprecated": false,
@@ -988390,7 +988830,7 @@
       "display_name": "H3MD Character Sheet Designer",
       "description": "H3MD Character Sheet Designer: character reference sheets with Qwen Image 2.1 in one point-and-click panel. One whole-body base picture, every other view changed from it (same clothes, size and background); head, expression, bust and portrait cells cut from whole bodies; close-ups, poses, wardrobe, expressions, single-cell redraw, 4K and H3 RefMod export.",
       "repository": "https://github.com/1113800942/comfyui-h3md-character-sheet-designer",
-      "github_stars": 18,
+      "github_stars": 20,
       "versions": {
         "0.17.0": {
           "version": "0.17.0",
@@ -988433,7 +988873,7 @@
       "display_name": "ComfyUI-Mie-Tela",
       "description": "Generate and edit images and videos with MiniMax H3, FastH3 Omni, Ideogram 4.6 and Viggle Remake in ComfyUI. Use Tela for audio and video continuation, two-stage refinement and RefVSR, RelayVSR or SeedVR2 upscaling.",
       "repository": "https://github.com/miemieeeee/comfyui-mie-tela",
-      "github_stars": 286,
+      "github_stars": 309,
       "versions": {
         "0.28.4": {
           "version": "0.28.4",
@@ -990214,8 +990654,13 @@
       "display_name": "MiniMax H3 Experiments",
       "description": "Experimental MiniMax H3 masked conditioning, latent compositing, and reference blending nodes for ComfyUI.",
       "repository": "https://github.com/kentskooking/comfyui-minimaxh3-experiment",
-      "github_stars": 127,
+      "github_stars": 138,
       "versions": {
+        "0.5.1": {
+          "version": "0.5.1",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/kentskooking/comfyui-minimaxh3-experiments/0.5.1/node.zip"
+        },
         "0.5.0": {
           "version": "0.5.0",
           "deprecated": false,
@@ -990527,7 +990972,7 @@
       "display_name": "SuperSAM",
       "description": "Super SAM: 100% pure internal-state Multi-Layer (L16+L22+L28) Plato's Key + Molmo3InstanceBridge connecting Molmo-3 4B directly into SAM 3.1 for 7-language prompts, visual attribute reasoning, external reference-image Re-ID, and fast video segmentation.",
       "repository": "https://github.com/alisson-anjos/supersam",
-      "github_stars": 4,
+      "github_stars": 7,
       "versions": {
         "0.3.2": {
           "version": "0.3.2",
@@ -990986,7 +991431,7 @@
       "display_name": "StrataRing",
       "description": "Run full-precision BF16 DiT models (Krea 2, MiniMax H3, Z-Image, Qwen-Image) on 8-12 GB GPUs with exact-size cudaHostRegister pinned ring-buffer streaming, lookahead PCIe prefetch, and zero-alloc LoRA patching.",
       "repository": "https://github.com/alexeyvolkoff/comfyui-strataring",
-      "github_stars": 40,
+      "github_stars": 42,
       "versions": {
         "0.1.8": {
           "version": "0.1.8",
@@ -991257,7 +991702,7 @@
       "display_name": "ACE Music V1 Flash \u00b7 T8star-Aix",
       "description": "31 native ComfyUI nodes for ACE Music v1 Flash. Generate songs, edit ABC scores, train and load LoRAs from models/loras and export audio. ACE Music https://acemusic.ai",
       "repository": "https://github.com/t8mars/comfyui-ace-music-v1-flash-t8",
-      "github_stars": 22,
+      "github_stars": 27,
       "versions": {
         "1.7.3": {
           "version": "1.7.3",
@@ -992092,6 +992537,11 @@
       "repository": "https://github.com/ukiyocompute/ukiyo-comfyui",
       "github_stars": 0,
       "versions": {
+        "0.1.2": {
+          "version": "0.1.2",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/ukiyo/ukiyo-gpu/0.1.2/node.zip"
+        },
         "0.1.1": {
           "version": "0.1.1",
           "deprecated": false,
@@ -992136,8 +992586,18 @@
       "display_name": "Geiru Cutting Room",
       "description": "Geiru Cutting Room: nodes for long MiniMax H3 videos. Geiru Prompt keeps a prompt for every context window or every clip of a chain in one H3 Prompt IDE style editor, Geiru Media Loader keeps each clip's reference files, and Geiru Reference To Video makes one conditioning per window. Geiru Audio Splitter loads, records, edits and splits one long audio track into H3-length clips, with Demucs separation, a ChatterBox voice changer and Whisper transcription built in. Geiru Video Splitter loads, trims, crops, masks and splits one long video into H3-length clips for video-to-video edits, with SAM 3.1 Auto Mask. Geiru Clip Combiner joins the finished clips back into one video.",
       "repository": "https://github.com/roycho87/geiru_cutting_room",
-      "github_stars": 42,
+      "github_stars": 43,
       "versions": {
+        "1.5.15": {
+          "version": "1.5.15",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/roycho87/geiru-audio-splitter/1.5.15/node.zip"
+        },
+        "1.5.14": {
+          "version": "1.5.14",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/roycho87/geiru-audio-splitter/1.5.14/node.zip"
+        },
         "1.5.13": {
           "version": "1.5.13",
           "deprecated": false,
@@ -992615,10 +993075,15 @@
     },
     "eyeya-adaptive-tile": {
       "display_name": "Adaptive Tile",
-      "description": "Model-agnostic adaptive image tiling for ComfyUI: split computes pure geometry and raw tile slices, unified merge rebuilds from tile geometry for both batch and list inputs with uniform-scale auto output and region-level feathered masks; plus tile/single-image color matching and an in-node A/B compare viewer for batch and tile-list inputs with PNG / synchronized MP4 video preview (alpha composited over black for video).",
+      "description": "Model-agnostic adaptive image tiling for ComfyUI: split computes pure geometry and raw tile slices, unified merge rebuilds from tile geometry for both batch and list inputs with uniform-scale auto output and region-level feathered masks; plus tile/single-image color matching, an in-node A/B image compare viewer for batch and tile-list inputs with PNG / synchronized MP4 video preview (alpha composited over black for video), and a dedicated native VIDEO compare viewer with per-side source-fps preview and original VIDEO pass-through.",
       "repository": "https://github.com/eyeyaya/comfyui-adaptivetile",
       "github_stars": 2,
       "versions": {
+        "2.6.0": {
+          "version": "2.6.0",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/eyeya/eyeya-adaptive-tile/2.6.0/node.zip"
+        },
         "2.5.1": {
           "version": "2.5.1",
           "deprecated": false,
@@ -992879,7 +993344,7 @@
       "display_name": "Dust (Sandflow): image to 3D program",
       "description": "Dust by Sandflow in ComfyUI: one to four images, or a text, become an editable sand3d program, executed in a confined process into a GLB.",
       "repository": "https://github.com/sandflow-ai/comfyui-dust",
-      "github_stars": 144,
+      "github_stars": 151,
       "versions": {
         "0.1.1": {
           "version": "0.1.1",
@@ -993161,7 +993626,7 @@
       "display_name": "AMD Token Lab (Free LLM Prompt Enhancer, Image Captioner & Chat)",
       "description": "Get a free API key at https://notebooks.amd.com/tokenlab. Free LLM and vision-model nodes powered by AMD Token Lab, the AMD AI Developer Program's free, OpenAI-compatible API. Prompt Writer turns a few words into a detailed FLUX, SD3 or SDXL prompt in 19 styles, ready for CLIP Text Encode. Image Caption describes, captions, tags or reverse-prompts single images and batches with vision models. Chat sends any prompt to DeepSeek, Qwen, Gemma or MiniCPM models and returns the answer plus the model's reasoning. Live model list, per-model reasoning effort, no extra Python packages.",
       "repository": "https://github.com/matrived/comfyui-amd-tokenlab",
-      "github_stars": 0,
+      "github_stars": 1,
       "versions": {
         "1.0.3": {
           "version": "1.0.3",
@@ -993524,7 +993989,7 @@
       "display_name": "ComfyUI-FilmHouse",
       "description": "Pro-grade cinematic finishing for ComfyUI. 16 GPU-accelerated nodes for sharpening, color grading, tone mapping and film grain, each with a built-in live-preview editor and presets.",
       "repository": "https://github.com/rookiestar28/comfyui-filmhouse",
-      "github_stars": 3,
+      "github_stars": 14,
       "versions": {
         "1.0.0": {
           "version": "1.0.0",
@@ -993715,7 +994180,7 @@
       "display_name": "TelaBridge - Frame Pin Video Bridge",
       "description": "Frame-pin video bridge for ComfyUI: fill the gap between two clips with the Tela engine (MiniMax H3 Ref2VA), or extend a single clip forward.",
       "repository": "https://github.com/strayly/comfyui-telabridge",
-      "github_stars": 3,
+      "github_stars": 4,
       "versions": {
         "2.0.0": {
           "version": "2.0.0",
@@ -993768,6 +994233,16 @@
       "repository": "https://github.com/projectatlantis-dev/comfyui-atlantis-worldbuilding",
       "github_stars": 0,
       "versions": {
+        "1.0.0": {
+          "version": "1.0.0",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/projectatlantis/comfyui-atlantis-worldbuilding/1.0.0/node.zip"
+        },
+        "0.9.1": {
+          "version": "0.9.1",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/projectatlantis/comfyui-atlantis-worldbuilding/0.9.1/node.zip"
+        },
         "0.9.0": {
           "version": "0.9.0",
           "deprecated": false,
@@ -993988,7 +994463,7 @@
       "display_name": "loopling Video (Seedance, Kling, PixVerse, Muse Video, HappyWan, MAGI-2)",
       "description": "AI video generator for ComfyUI on the loopling video API: text to video, image to video, reference to video, first and last frame, video edit and extend, with Seedance 2.6, Seedance 2.5, Seedance 2.0, Kling 4.5, Kling 4.0, HappyWan, MAGI-2, Gemini Omni 1.2 Flash, PixVerse V7 and Muse Video 2. Make a 480p draft and promote it to 1080p or 4K. AI video generation with one key: the model list and each model's limits are read from the API.",
       "repository": "https://github.com/loopling-ai/comfyui-loopling-video",
-      "github_stars": 0,
+      "github_stars": 1,
       "versions": {
         "0.2.6": {
           "version": "0.2.6",
@@ -994442,7 +994917,7 @@
       "display_name": "Red's MiniMax Outpaint",
       "description": "Extend 24 fps video with MiniMax H3. Includes a visual canvas, up to three image references, sliding windows, live preview and a headless API.",
       "repository": "https://github.com/hdmotionpersonal/redsminimaxoutpaint",
-      "github_stars": 15,
+      "github_stars": 17,
       "versions": {
         "1.1.2": {
           "version": "1.1.2",
@@ -994991,6 +995466,16 @@
       "repository": "https://github.com/jacid23/basement-nodes",
       "github_stars": 0,
       "versions": {
+        "2.1.1": {
+          "version": "2.1.1",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/jacid23/basement-nodes/2.1.1/node.zip"
+        },
+        "2.1.0": {
+          "version": "2.1.0",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/jacid23/basement-nodes/2.1.0/node.zip"
+        },
         "2.0.0": {
           "version": "2.0.0",
           "deprecated": false,
@@ -995040,7 +995525,7 @@
       "display_name": "ComfyUI-H3cApp",
       "description": "ComfyUI nodes that call a running H3cApp instance through its native local HTTP API.",
       "repository": "https://github.com/cozooo/comfyui-h3capp",
-      "github_stars": 0,
+      "github_stars": 1,
       "versions": {
         "0.2.0": {
           "version": "0.2.0",
@@ -995163,6 +995648,11 @@
       "repository": "https://github.com/ianlebot/comfyui-view-projection",
       "github_stars": 1,
       "versions": {
+        "1.0.1": {
+          "version": "1.0.1",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/ianlebot/view-projection/1.0.1/node.zip"
+        },
         "1.0.0": {
           "version": "1.0.0",
           "deprecated": false,
@@ -995385,10 +995875,15 @@
     },
     "comfyui-modsignal-guard": {
       "display_name": "ComfyUI ModSignal Guard",
-      "description": "Pre-generation cross-modal safety guard (prompt + up to 6 ref images) and post-generation visual screening nodes for ComfyUI powered by ModSignal (50 disentangled risk signals).",
+      "description": "Pre-generation cross-modal safety guard (prompt + up to 6 ref images) and post-generation visual screening nodes for ComfyUI powered by ModSignal (58 disentangled risk signals).",
       "repository": "https://github.com/modsignal-dev/comfyui-modsignal-guard",
       "github_stars": 0,
       "versions": {
+        "1.0.3": {
+          "version": "1.0.3",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/modsignal/comfyui-modsignal-guard/1.0.3/node.zip"
+        },
         "1.0.2": {
           "version": "1.0.2",
           "deprecated": false,
@@ -995752,8 +996247,13 @@
       "display_name": "ComfyUI-SSG-Smart-Modules",
       "description": "Modular ComfyUI node pack covering model loading, prompting, LoRA management, masking, detailing, upscaling, saving, and video/assistant workflows\u2014standalone or linked over the SSG Smart Socket bus.",
       "repository": "https://github.com/sgtsauv/comfyui-ssg-smart-modules",
-      "github_stars": 2,
+      "github_stars": 6,
       "versions": {
+        "4.1.4": {
+          "version": "4.1.4",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/sgtsauv/comfyui-ssg-smart-modules/4.1.4/node.zip"
+        },
         "4.1.1": {
           "version": "4.1.1",
           "deprecated": false,
@@ -995999,6 +996499,11 @@
       "repository": "https://github.com/baby518-comfyui/comfyui-promptbox",
       "github_stars": 0,
       "versions": {
+        "1.5.6": {
+          "version": "1.5.6",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/baby518/promptbox/1.5.6/node.zip"
+        },
         "1.5.5": {
           "version": "1.5.5",
           "deprecated": false,
@@ -996156,6 +996661,11 @@
       "repository": "https://github.com/reinlink/comfyui-murphys-toolkit",
       "github_stars": 0,
       "versions": {
+        "1.6.3": {
+          "version": "1.6.3",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/reinlink/comfyui-murphys-toolkit/1.6.3/node.zip"
+        },
         "1.6.2": {
           "version": "1.6.2",
           "deprecated": false,
@@ -996236,6 +996746,11 @@
       "repository": "https://github.com/founden-bot/comfyui-gpu-rent-cost",
       "github_stars": 0,
       "versions": {
+        "1.1.0": {
+          "version": "1.1.0",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/fastgpu/gpu-rent-cost/1.1.0/node.zip"
+        },
         "1.0.0": {
           "version": "1.0.0",
           "deprecated": false,
@@ -996365,7 +996880,7 @@
       "display_name": "Workflow Dispatcher",
       "description": "Dispatch queued JSON instructions from external apps to switch the model, optional CLIP, prompt, and image output settings in a running ComfyUI workflow.",
       "repository": "https://github.com/ruminar/comfyui-workflowdispatcher",
-      "github_stars": 0,
+      "github_stars": 1,
       "versions": {
         "0.1.0": {
           "version": "0.1.0",
@@ -996440,7 +996955,7 @@
       "display_name": "ComfyUI Audio Crossfade Loop",
       "description": "Continuum Music Suite for ComfyUI: seamless equal-power crossfade looping, stereo auto-panning, VST3 synths/FX, prime-step polyrhythms, Ollama AI arrangement, headless .bin preset capture, and 6-stem lossless FLAC export.",
       "repository": "https://github.com/aurovine1/comfyui-audiocrossfadeloop",
-      "github_stars": 0,
+      "github_stars": 4,
       "versions": {
         "1.0.0": {
           "version": "1.0.0",
@@ -996473,6 +996988,11 @@
       "repository": "https://github.com/linus74/comfyui-clean-templates",
       "github_stars": 0,
       "versions": {
+        "4.3.2": {
+          "version": "4.3.2",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/linus74/comfyui-clean-templates/4.3.2/node.zip"
+        },
         "4.3.1": {
           "version": "4.3.1",
           "deprecated": false,
@@ -996489,8 +997009,18 @@
       "display_name": "ComfyUI-Code2Video",
       "description": "Short films, 3D shots and motion graphics built from ComfyUI nodes: text, shapes, charts, captions, particles, 3D scenes drawn in real time or path traced by Blender Cycles, Lottie, effects, transitions and audio, rendered to MP4 or IMAGE.",
       "repository": "https://github.com/jtydhr88/comfyui-code2video",
-      "github_stars": 29,
+      "github_stars": 51,
       "versions": {
+        "1.2.0": {
+          "version": "1.2.0",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/jtydhr88/comfyui-code2video/1.2.0/node.zip"
+        },
+        "1.1.0": {
+          "version": "1.1.0",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/jtydhr88/comfyui-code2video/1.1.0/node.zip"
+        },
         "1.0.2": {
           "version": "1.0.2",
           "deprecated": false,
@@ -996527,6 +997057,21 @@
       "repository": "https://github.com/grtectools/comfyui-grtec-mosaic",
       "github_stars": 0,
       "versions": {
+        "0.2.4": {
+          "version": "0.2.4",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/grtec-tools/comfyui-grtec-mosaic/0.2.4/node.zip"
+        },
+        "0.2.3": {
+          "version": "0.2.3",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/grtec-tools/comfyui-grtec-mosaic/0.2.3/node.zip"
+        },
+        "0.2.2": {
+          "version": "0.2.2",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/grtec-tools/comfyui-grtec-mosaic/0.2.2/node.zip"
+        },
         "0.2.1": {
           "version": "0.2.1",
           "deprecated": false,
@@ -996541,10 +997086,15 @@
     },
     "comfyui-h3-openingguard": {
       "display_name": "H3 Opening Guard",
-      "description": "Reduce local opening highlights on decoded clips, including H3 Motion Context Trim outputs. Optional MiniMax H3 Director grade bypass and seam checks. \u901a\u7528\u63a5\u7eed\u9632\u4eae\u6591\u4e0e\u5bfc\u6f14\u53f0\u63a5\u7f1d\u68c0\u67e5\u3002",
+      "description": "Reduce local opening highlights on decoded clips, including H3 Motion Context Trim outputs. Optional MiniMax H3 Director grade bypass and seam checks.",
       "repository": "https://github.com/penumbrill/comfyui-h3-openingguard",
       "github_stars": 0,
       "versions": {
+        "1.1.1": {
+          "version": "1.1.1",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/penumbrill/comfyui-h3-openingguard/1.1.1/node.zip"
+        },
         "1.1.0": {
           "version": "1.1.0",
           "deprecated": false,
@@ -996574,8 +997124,23 @@
       "display_name": "H3Depth: video depth and automatic 3D",
       "description": "Monocular depth estimation for video, with automatic 3D, made with MiniMax H3. One step, videos of any length, 16-bit depth, on a 16 GB graphics card. Opens as an app and downloads its own models.",
       "repository": "https://github.com/rowan3d/h3depth",
-      "github_stars": 0,
+      "github_stars": 7,
       "versions": {
+        "1.0.3": {
+          "version": "1.0.3",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/rowan3d/h3depth/1.0.3/node.zip"
+        },
+        "1.0.2": {
+          "version": "1.0.2",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/rowan3d/h3depth/1.0.2/node.zip"
+        },
+        "1.0.1": {
+          "version": "1.0.1",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/rowan3d/h3depth/1.0.1/node.zip"
+        },
         "1.0.0": {
           "version": "1.0.0",
           "deprecated": false,
@@ -996624,10 +997189,25 @@
     },
     "neron-audio-studio": {
       "display_name": "\ud83c\udf9a Neron Audio Studio",
-      "description": "\ud83c\udf9a Neron Audio Studio \u2014 \u043c\u0443\u0437\u044b\u043a\u0430\u043b\u044c\u043d\u0430\u044f \u0441\u0442\u0443\u0434\u0438\u044f \u043f\u0440\u044f\u043c\u043e \u0432 ComfyUI: \u0431\u0430\u0440\u0430\u0431\u0430\u043d\u044b, \u043f\u0438\u0430\u043d\u0438\u043d\u043e, \u0441\u044d\u043c\u043f\u043b\u0435\u0440, \u00ab\u0421\u0442\u0443\u0434\u0438\u044f\u00bb \u0441\u043e \u0441\u0431\u043e\u0440\u043a\u043e\u0439 \u0442\u0440\u0435\u043a\u0430, \u0412\u0438\u0434\u0435\u043e-\u0441\u044d\u043c\u043f\u043b\u0435\u0440 \u0441 \u043f\u0435\u0440\u0435\u0445\u043e\u0434\u0430\u043c\u0438, \u041f\u0443\u043b\u044c\u0442 (\u044d\u043a\u0432\u0430\u043b\u0430\u0439\u0437\u0435\u0440, \u044d\u0445\u043e, \u0432\u0438\u0434\u0435\u043e \u043f\u043e\u0434 \u043c\u0443\u0437\u044b\u043a\u0443), DJ-\u043f\u0443\u043b\u044c\u0442, \u0432\u0441\u0442\u0440\u043e\u0435\u043d\u043d\u0430\u044f \u0442\u0435\u043c\u0430 \u0438 RU/EN. \u0412\u0441\u0451 \u0441\u043b\u0443\u0448\u0430\u0435\u0442\u0441\u044f \u043d\u0430 \u043d\u043e\u0434\u0430\u0445 \u0431\u0435\u0437 Queue. A music studio inside ComfyUI: drums, piano, sampler, arrange studio, Video Sampler with transitions, Pult mixer with EQ and reverb, DJ controller, built-in theme and RU/EN. Everything plays right on the nodes, no Queue needed.",
+      "description": "\ud83c\udf9a Neron Audio Studio \u2014 \u043c\u0443\u0437\u044b\u043a\u0430\u043b\u044c\u043d\u0430\u044f \u0441\u0442\u0443\u0434\u0438\u044f \u043f\u0440\u044f\u043c\u043e \u0432 ComfyUI: \u0433\u0435\u043d\u0435\u0440\u0430\u0442\u043e\u0440 \u043f\u0435\u0441\u0435\u043d (ACE Music v1 Flash + LLM-\u0434\u0438\u0440\u0435\u043a\u0442\u043e\u0440), \u0431\u0430\u0440\u0430\u0431\u0430\u043d\u044b, \u043f\u0438\u0430\u043d\u0438\u043d\u043e, \u0441\u044d\u043c\u043f\u043b\u0435\u0440, \u00ab\u0421\u0442\u0443\u0434\u0438\u044f\u00bb \u0441\u043e \u0441\u0431\u043e\u0440\u043a\u043e\u0439 \u0442\u0440\u0435\u043a\u0430, \u0412\u0438\u0434\u0435\u043e-\u0441\u044d\u043c\u043f\u043b\u0435\u0440 \u0441 \u043f\u0435\u0440\u0435\u0445\u043e\u0434\u0430\u043c\u0438, \u041f\u0443\u043b\u044c\u0442 (\u044d\u043a\u0432\u0430\u043b\u0430\u0439\u0437\u0435\u0440, \u044d\u0445\u043e, \u0432\u0438\u0434\u0435\u043e \u043f\u043e\u0434 \u043c\u0443\u0437\u044b\u043a\u0443), DJ-\u043f\u0443\u043b\u044c\u0442, \u0432\u0441\u0442\u0440\u043e\u0435\u043d\u043d\u0430\u044f \u0442\u0435\u043c\u0430 \u0438 RU/EN. \u0412\u0441\u0451 \u0441\u043b\u0443\u0448\u0430\u0435\u0442\u0441\u044f \u043d\u0430 \u043d\u043e\u0434\u0430\u0445 \u0431\u0435\u0437 Queue. A music studio inside ComfyUI: song generator (ACE Music v1 Flash + LLM director), drums, piano, sampler, arrange studio, Video Sampler with transitions, Pult mixer with EQ and reverb, DJ controller, built-in theme and RU/EN. Everything plays right on the nodes, no Queue needed.",
       "repository": "https://github.com/neron5480-cell/neron43/tree/main/neron_audio_studio",
       "github_stars": 0,
       "versions": {
+        "2.0.3": {
+          "version": "2.0.3",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/neron/neron-audio-studio/2.0.3/node.zip"
+        },
+        "2.0.2": {
+          "version": "2.0.2",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/neron/neron-audio-studio/2.0.2/node.zip"
+        },
+        "2.0.1": {
+          "version": "2.0.1",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/neron/neron-audio-studio/2.0.1/node.zip"
+        },
         "2.0.0": {
           "version": "2.0.0",
           "deprecated": false,
@@ -996667,6 +997247,11 @@
       "repository": "https://github.com/sean-bradley/sbcode-ace-step",
       "github_stars": 0,
       "versions": {
+        "1.0.4": {
+          "version": "1.0.4",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/sbcode/sbcode-ace-step/1.0.4/node.zip"
+        },
         "1.0.3": {
           "version": "1.0.3",
           "deprecated": false,
@@ -996678,7 +997263,7 @@
       "display_name": "SimpliJutsu",
       "description": "Swap people and things, restyle a clip, or bring a picture to life. Open source, runs locally inside ComfyUI.",
       "repository": "https://github.com/simpligen/simplijutsu",
-      "github_stars": 0,
+      "github_stars": 19,
       "versions": {
         "0.1.0": {
           "version": "0.1.0",
@@ -996704,7 +997289,7 @@
       "display_name": "WorldVerse-AR T8",
       "description": "WorldVerse-AR camera choreography, local autoregressive video generation, comparison and clip exports.",
       "repository": "https://github.com/t8mars/comfyui-worldverse-t8",
-      "github_stars": 0,
+      "github_stars": 1,
       "versions": {
         "1.1.1": {
           "version": "1.1.1",
@@ -996715,6 +997300,326 @@
           "version": "1.1.0",
           "deprecated": false,
           "download_url": "https://cdn.comfy.org/t8star/worldverse-t8/1.1.0/node.zip"
+        }
+      }
+    },
+    "comfyui-ace-flash-tools": {
+      "display_name": "ACE Music Flash Tools",
+      "description": "Reference-aware nodes for ACE Music v1 Flash: hum continuation, covers, plan locks, score surgery, token editing, lyric replacement and mashups.",
+      "repository": "https://github.com/supermind-poster/comfyui-ace-music-flash-tools",
+      "github_stars": 2,
+      "versions": {
+        "0.2.0": {
+          "version": "0.2.0",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/supermind/comfyui-ace-flash-tools/0.2.0/node.zip"
+        }
+      }
+    },
+    "comfyui-bart-cinema": {
+      "display_name": "ComfyUI-BART",
+      "description": "ComfyUI-BART: Unified MiniMax H3 Cinema Studio, Multi-Engine Image Studio (Krea / H3 / MOSS), Live Preview, Upscale, Color Anchor, Render Guard & Minimap.",
+      "repository": "https://github.com/m2408b-commits/comfyui-bart",
+      "github_stars": 0,
+      "versions": {
+        "5.52.0": {
+          "version": "5.52.0",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/bartcinema/comfyui-bart-cinema/5.52.0/node.zip"
+        },
+        "5.50.0": {
+          "version": "5.50.0",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/bartcinema/comfyui-bart-cinema/5.50.0/node.zip"
+        }
+      }
+    },
+    "comfyui-ea-llm": {
+      "display_name": "EA LLM",
+      "description": "Turn a short idea or an image into a full prompt with your own local LLM, then get the VRAM back before the sampler starts. Confirmed unload, or keep it loaded. Works with LM Studio, Ollama, llama.cpp, llama-swap, Strata, Basalt, Infernix and any OpenAI-compatible API.",
+      "repository": "https://github.com/enragedantelope/comfyui-ea-llm",
+      "github_stars": 0,
+      "versions": {
+        "0.2.0": {
+          "version": "0.2.0",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/enragedantelope/comfyui-ea-llm/0.2.0/node.zip"
+        },
+        "0.1.0": {
+          "version": "0.1.0",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/enragedantelope/comfyui-ea-llm/0.1.0/node.zip"
+        }
+      }
+    },
+    "comfyui-gx-prompt-builder": {
+      "display_name": "gx Prompt Builder",
+      "description": "Build prompts from wildcard / tag YAML files: sidebar browser, sections, templates, favorites, and tag / wildcard / saved prompt nodes.",
+      "repository": "https://github.com/guxwa/comfyui-gx-prompt-builder",
+      "github_stars": 0,
+      "versions": {
+        "1.0.2": {
+          "version": "1.0.2",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/guxwa/comfyui-gx-prompt-builder/1.0.2/node.zip"
+        },
+        "1.0.1": {
+          "version": "1.0.1",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/guxwa/comfyui-gx-prompt-builder/1.0.1/node.zip"
+        },
+        "1.0.0": {
+          "version": "1.0.0",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/guxwa/comfyui-gx-prompt-builder/1.0.0/node.zip"
+        }
+      }
+    },
+    "comfyui-matchy-enhance": {
+      "display_name": "Matchy Enhance (AI Video Realism)",
+      "description": "Remove the plastic AI look from Wan 2.2, LTX-2.5, HunyuanVideo, and Kling clips right inside ComfyUI.",
+      "repository": "https://github.com/abcxz/comfyui-matchy-enhance",
+      "github_stars": 0,
+      "versions": {
+        "1.0.1": {
+          "version": "1.0.1",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/matchylabs/comfyui-matchy-enhance/1.0.1/node.zip"
+        },
+        "1.0.0": {
+          "version": "1.0.0",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/matchylabs/comfyui-matchy-enhance/1.0.0/node.zip"
+        }
+      }
+    },
+    "comfyui-multitrack-audio": {
+      "display_name": "MultiTrack Audio",
+      "description": "One ComfyUI node: a timeline editor for audio: sections, speaker detection and editing, one output per speaker, optional multi-track save.",
+      "repository": "https://github.com/supermind-poster/comfyui-multitrackaudio",
+      "github_stars": 3,
+      "versions": {
+        "0.4.0": {
+          "version": "0.4.0",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/supermind/comfyui-multitrack-audio/0.4.0/node.zip"
+        }
+      }
+    },
+    "comfyui-qg-vosr2": {
+      "display_name": "ComfyUI-QG-VOSR2",
+      "description": "QG ComfyUI nodes for VOSR 2.0 one-step image super-resolution (LightningDiT + Qwen-Image 2D VAE + DINOv2-L): model loader and tiled upscale.",
+      "repository": "https://github.com/live1617/comfyui-qg-vosr2",
+      "github_stars": 0,
+      "versions": {
+        "0.2.1": {
+          "version": "0.2.1",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/live1617/comfyui-qg-vosr2/0.2.1/node.zip"
+        },
+        "0.2.0": {
+          "version": "0.2.0",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/live1617/comfyui-qg-vosr2/0.2.0/node.zip"
+        },
+        "0.1.0": {
+          "version": "0.1.0",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/live1617/comfyui-qg-vosr2/0.1.0/node.zip"
+        }
+      }
+    },
+    "comfyui-tikiapi": {
+      "display_name": "TikiAPI: Video and Image Generation",
+      "description": "TikiAPI nodes for ComfyUI: cheaper video generation with Seedance, Kling, Wan, Gemini Omni, MAGI-2 and more, plus image models. Pay per result, no GPU needed.",
+      "repository": "https://github.com/tikiapi/comfyui-tikiapi",
+      "github_stars": 0,
+      "versions": {
+        "0.1.0": {
+          "version": "0.1.0",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/tikiapi/comfyui-tikiapi/0.1.0/node.zip"
+        }
+      }
+    },
+    "comfyui-wan22-cloud": {
+      "display_name": "Wan 2.2 Cloud Generate (Matchy Labs)",
+      "description": "Zero-dependency ComfyUI custom node for cloud Wan 2.2 text-to-video (50 clips for $5, optional natural-camera LoRA) via Matchy Studio.",
+      "repository": "https://github.com/abcxz/comfyui-wan22-cloud",
+      "github_stars": 0,
+      "versions": {
+        "1.0.0": {
+          "version": "1.0.0",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/matchylabs/comfyui-wan22-cloud/1.0.0/node.zip"
+        }
+      }
+    },
+    "comfyui-wardrobe-studio": {
+      "display_name": "ComfyUI Wardrobe Studio",
+      "description": "Interactive visual wardrobe & outfit builder for ComfyUI with searchable WebP preview cards, per-slot material/color customization, multi-model 1-click preview generation (Flux 3, Qwen-Image 2.1, MOSS-Image, Ideogram 4.6, Krea-2, SDXL, Custom JSON), and a TXT-driven random outfit combiner.",
+      "repository": "https://github.com/fencernodes/comfyui-wardrobe-studio",
+      "github_stars": 2,
+      "versions": {
+        "1.0.0": {
+          "version": "1.0.0",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/fencernodes/comfyui-wardrobe-studio/1.0.0/node.zip"
+        }
+      }
+    },
+    "comfyui_multi_audio_mixer": {
+      "display_name": "Multi Audio Mixer (8-Slot)",
+      "description": "8-ch audio mixer with live preview.",
+      "repository": "https://github.com/trancesupura/comfyui-multi-audio-mixer",
+      "github_stars": 0,
+      "versions": {
+        "1.0.4": {
+          "version": "1.0.4",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/trance-supura/comfyui_multi_audio_mixer/1.0.4/node.zip"
+        },
+        "1.0.3": {
+          "version": "1.0.3",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/trance-supura/comfyui_multi_audio_mixer/1.0.3/node.zip"
+        },
+        "1.0.2": {
+          "version": "1.0.2",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/trance-supura/comfyui_multi_audio_mixer/1.0.2/node.zip"
+        },
+        "1.0.1": {
+          "version": "1.0.1",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/trance-supura/comfyui_multi_audio_mixer/1.0.1/node.zip"
+        },
+        "1.0.0": {
+          "version": "1.0.0",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/trance-supura/comfyui_multi_audio_mixer/1.0.0/node.zip"
+        }
+      }
+    },
+    "drama3-studio": {
+      "display_name": "Drama 3 Studio",
+      "description": "Fish Audio Drama 3 text to speech, natively in ComfyUI: voice cloning, dialogue and inline cues on cards from 8 GB, plus a native Qwen3-ASR and the Drama 3 Studio editor.",
+      "repository": "https://github.com/supermind-poster/comfyui-drama3-studio",
+      "github_stars": 1,
+      "versions": {
+        "0.2.0": {
+          "version": "0.2.0",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/supermind/drama3-studio/0.2.0/node.zip"
+        }
+      }
+    },
+    "easy-image-nodes": {
+      "display_name": "Easy Image Nodes",
+      "description": "A Custom Node to easily load Image & Images and Prompt & Prompts from a folder and Save with Prompt Metadata.",
+      "repository": "https://github.com/mengod-gh/comfyui-easy-image-nodes",
+      "github_stars": 2,
+      "versions": {
+        "1.1.0": {
+          "version": "1.1.0",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/mengod/easy-image-nodes/1.1.0/node.zip"
+        },
+        "1.0.2": {
+          "version": "1.0.2",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/mengod/easy-image-nodes/1.0.2/node.zip"
+        }
+      }
+    },
+    "h3-facetrack-manual": {
+      "display_name": "H3 FaceTrack Manual",
+      "description": "A hand-steered crop box add-on for ComfyUI-H3-FaceRefine: place crop keyframes manually, track forwards/backwards, calibrate with YOLO and edit shots on a timeline.",
+      "repository": "https://github.com/supermind-poster/comfyui-h3-facetrackmanual",
+      "github_stars": 0,
+      "versions": {
+        "1.0.0": {
+          "version": "1.0.0",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/supermind/h3-facetrack-manual/1.0.0/node.zip"
+        }
+      }
+    },
+    "livevae": {
+      "display_name": "ComfyUI_LiveVAE",
+      "description": "LiveVAE streaming video VAE for MiniMax-H3 modified for use in ComfyUI",
+      "repository": "https://github.com/bobrandomnumber/comfyui_livevae",
+      "github_stars": 0,
+      "versions": {
+        "0.1.1": {
+          "version": "0.1.1",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/bobrandomnumber/livevae/0.1.1/node.zip"
+        }
+      }
+    },
+    "magshawk-seedvr2-video-upscaler": {
+      "display_name": "SeedVR2 Video Upscaler by magshawk",
+      "description": "Upscale video in small, resumable SeedVR2 batches with lossless FFV1 or disk-saving H.264 intermediates.",
+      "repository": "https://github.com/magshawk/comfyui-seedvr2-video-upscaler",
+      "github_stars": 0,
+      "versions": {
+        "1.0.0": {
+          "version": "1.0.0",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/magshawk/magshawk-seedvr2-video-upscaler/1.0.0/node.zip"
+        }
+      }
+    },
+    "minimax-h3-telaengine": {
+      "display_name": "MiniMax H3 TelaEngine & H3 Studio",
+      "description": "MiniMax H3 in ComfyUI via the Tela C++/CUDA engine and H3 Studio timeline: checkpoints, LoRA, FL2VA, extend/pins, windowing, live preview, 2K refine and timeline generation.",
+      "repository": "https://github.com/supermind-poster/comfyui-minimaxh3-telaengine",
+      "github_stars": 0,
+      "versions": {
+        "1.0.0": {
+          "version": "1.0.0",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/supermind/minimax-h3-telaengine/1.0.0/node.zip"
+        }
+      }
+    },
+    "pixrenderer": {
+      "display_name": "PixRenderer",
+      "description": "PixRenderer: VAE-Free Streaming Generative Reference Rendering",
+      "repository": "https://github.com/enderfga/pixrenderer",
+      "github_stars": 288,
+      "versions": {
+        "1.0.1": {
+          "version": "1.0.1",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/enderfga/pixrenderer/1.0.1/node.zip"
+        }
+      }
+    },
+    "renderslip": {
+      "display_name": "RenderSlip",
+      "description": "Automatically record workflow timings in the ComfyUI sidebar. Spot cache hits, compare two runs and share a receipt without prompts or files.",
+      "repository": "https://github.com/a842869143-source/comfyui-renderslip",
+      "github_stars": 0,
+      "versions": {
+        "1.0.1": {
+          "version": "1.0.1",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/a842869143-source/renderslip/1.0.1/node.zip"
+        }
+      }
+    },
+    "supabird": {
+      "display_name": "SupaBird",
+      "description": "Send a generated image or video to SupaBird as a draft, or schedule it to X, LinkedIn, Threads, Bluesky, Instagram, TikTok and Facebook Pages.",
+      "repository": "https://github.com/farid18baku/comfyui-supabird",
+      "github_stars": 0,
+      "versions": {
+        "1.0.0": {
+          "version": "1.0.0",
+          "deprecated": false,
+          "download_url": "https://cdn.comfy.org/supabird/supabird/1.0.0/node.zip"
         }
       }
     },
@@ -1010418,14 +1011323,6 @@
       "display_name": "ComfyUI-Allen-Yinpin",
       "description": "",
       "repository": "https://github.com/mayunejie/comfyui-allen-yinpin",
-      "github_stars": 0,
-      "source": "manager",
-      "versions": {}
-    },
-    "manager_mengod_gh_comfyui_easy_image_nodes": {
-      "display_name": "ComfyUI-Easy-Image-Nodes",
-      "description": "",
-      "repository": "https://github.com/mengod-gh/comfyui-easy-image-nodes",
       "github_stars": 0,
       "source": "manager",
       "versions": {}
